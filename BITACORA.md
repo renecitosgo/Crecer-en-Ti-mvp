@@ -15,4 +15,11 @@ Decisiones tomadas:
 - De acá en adelante, el trabajo de desarrollo de la App (diseño, carga en base44, código, fichas, revisión de seguridad) se hace dentro de un **Proyecto de Cowork** (no en tareas sueltas), para que el contexto quede disponible de una tarea a la siguiente sin tener que reexplicarlo. Tareas sueltas quedan solo para algo puntual y aislado, sin relación con el desarrollo de la App.
 - Plan para GitHub (pendiente de ejecutar): iniciar el repositorio como **privado**. Versionar `ingestion/` (scripts, `package.json`, `tsconfig.json` — no `data/*.json` ni `*.sql`), `server/`, `README.md`, `.gitignore`, `.env.example`. Excluir del repo (agregar a `.gitignore`): `Carpeta de René/` completa (documentos legales, fotos personales, imágenes de marca/avatar — no corresponden a un repo de código) además de lo que ya excluye (`.env`, `node_modules`, datos generados). Commitear con mensajes cortos cada cambio con sentido, para que el historial de git funcione como memoria técnica complementaria a esta bitácora.
 
-Pendiente para la próxima sesión (ya dentro del Proyecto de Cowork): `git init` + ajustar `.gitignore` + primer commit; definir la(s) skill(s) para el flujo de diseño → base44, la estructura de las fichas de contenido, y el checklist de revisión de seguridad técnica de la App (quedó pendiente desde el 2026-09-02).
+### Repositorio GitHub creado y primer push
+
+- Se creó el repositorio **privado** `renecitosgo/se-feliz-nt-mvp` en GitHub.
+- `.gitignore` final: `.env`, `node_modules/`, `ingestion/data/*.sql`, `ingestion/data/*.json`, `Carpeta de René/`, `*.bak` (se excluyeron también los backups sueltos `ingestion/scripts/*.ts.bak`, redundantes una vez que el historial de git cumple esa función).
+- `git init`, primer commit (19 archivos: `ingestion/` sin `data/` ni `.bak`, `server/`, `README.md`, `BITACORA.md`, `.gitignore`, `.env.example`, `test-mvp.ps1`) y `git push -u origin main`. Rama `main` trackeando `origin/main`.
+- Identidad de Git configurada localmente (`user.name` / `user.email`).
+
+Pendiente para la próxima sesión: definir la(s) skill(s) para el flujo de diseño → base44, la estructura de las fichas de contenido, y el checklist de revisión de seguridad técnica de la App (pendiente desde el 2026-09-02).
