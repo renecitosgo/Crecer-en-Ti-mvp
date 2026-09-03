@@ -1,0 +1,23 @@
+{
+  "name": "se-feliz-ingestion",
+  "type": "module",
+  "scripts": {
+    "sql-a-json": "tsx scripts/01-convertir-sql-a-json.ts",
+    "segmentar": "tsx scripts/02-segmentar-pasajes.ts",
+    "embeddings": "tsx scripts/03-embeddings-y-upsert.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "@pinecone-database/pinecone": "^3.0.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.68.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

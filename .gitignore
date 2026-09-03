@@ -1,0 +1,6 @@
+.env
+node_modules/
+ingestion/data/*.sql
+ingestion/data/*.json
+Carpeta de René/
+*.bak
