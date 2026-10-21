@@ -4624,3 +4624,23 @@ Decisión de René: quedan solo las líneas nacionales y oficiales. Se quitó el
 - **Onboarding:** «Espiritualidad Cristiana» en el onboarding a propósito (decisión de René); campo de nombre en la pantalla 00; borrador de la pantalla 11b Avisos; consentimiento en pausa hasta la asesoría legal.
 - **EE. UU.:** el filtro no se rehace; se suman frases de latinos en EE. UU. e inglés al banco en la fase 2.
 - **René:** commit de `server/main.ts`, `server/main.test.ts`, `server/banco-gate.json`, `Plan de Lanzamiento MVP — 90 días.md`, `BITACORA.md` y `Camino a la Beta.md`.
+
+### 21/10/2026 (cont.) — Señal de inicio de la construcción y tablas de datos
+
+- **Inicio de la construcción:** con las fundaciones listas, René va a crear la cuenta de Base44 y avisar. El nombre definitivo y los textos legales solo hacen falta para abrir la Beta, no para construir.
+- **Tablas de datos** (borrador): `Estru MIA de App Datos de René/Sobre Datos y Privacidad/Se_Feliz_Tablas_de_Datos_V1.md`. 21 entidades con sus reglas de acceso (cada persona solo lo suyo; el administrador no figura en las reglas; lo que escribe el servidor con permiso de servicio), plazos de borrado y lo que no se guarda en ninguna tabla. El diario guarda solo texto cifrado más `diary_salt` y `diary_check` en el perfil.
+- **Decisiones de René:** tema claro en la Beta (el oscuro, en la versión paga); logo y paleta se aprueban con el nombre nuevo.
+- **Base44 (a confirmar en su página de precios):** funciones del servidor, dominio propio y GitHub desde el plan Builder.
+- **AAIP:** se inscribe la base con las tablas cerradas y antes de que entre la primera persona real.
+
+### 21/10/2026 (cont.) — Búsqueda de nombre: análisis y familia «Crezco + …»
+
+Análisis de marketing de «Crecer en ti»: lecturas válidas «algo crece en ti» y «crecer en Ti» (Dios); la lectura «crecer en uno mismo» no es natural sin «mismo» (corregido). Riesgos: confusión con «creer en ti», embarazo, necesita frase que diga qué es la app. «Crecer por ti» y «Crecer por mí» descartados como nombre (genéricos; «por mí» = «me da igual»), útiles para campañas. Nueva familia en primera persona: «Crezco en todo» (recomendada), «Crezco contigo», «Crezco de raíz», «Crezco hoy». INPI (René): «CREZCO» concedida, mixta, clases 29 y 30 (alimentos), vence 2035; distinta de las clases de la app, a evaluar con el agente. Detalle en `Camino a la Beta.md`, línea 3.
+
+### 21/10/2026 (cont.) — Nombre: René se inclina por «Crecer en Ti»
+
+Exploradas y descartadas: «Crezco en calma / en paz / en armonía», «En serenidad». René se inclina por **«Crecer en Ti»**: INPI exacto sin registros y `crecerenti.com` libre. Primer filtro de traducciones y parecidos (Justia/USPTO, App Store, web): sin «GROW IN YOU» registrada; cercanos «Grow: Christian Social App» (inglés, una palabra) y marcas con «CRECER» en otros rubros; «Creer en ti» sin marca encontrada. Falta búsqueda de similares con el agente y registrar el dominio. Detalle en `Camino a la Beta.md`, línea 3.
+
+### 21/10/2026 (cont.) — Evaluación: LLC desde la Beta
+
+René evalúa constituir la LLC de Wyoming ya, hacer la Beta a su nombre y pasar a la versión paga en EE. UU. desde el día 90, para no duplicar traspasos (cuentas, dominio, marca). Estimación de Claude, con fuentes públicas y rangos de mercado: LLC ≈ US$350–1.000 el primer año y US$300–800 por año (Wyoming US$100 de alta y US$60 de informe anual mínimo, agente registrado, Formulario 5472 con multa de US$25.000 si se omite; BOI ya no se presenta desde agosto de 2026); marcas ≈ US$1.500–4.000 (USPTO US$350 por clase) más el INPI (≈ $36.000 por clase). Los impuestos en Argentina los resuelve el contador de René. Consulta completa (43 preguntas, calendario de obligaciones y tabla de presupuesto) en `Carpeta de René/.../legales/Consulta al abogado - LLC.md`.

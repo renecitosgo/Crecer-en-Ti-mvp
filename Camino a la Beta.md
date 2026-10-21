@@ -20,6 +20,7 @@ Hoja de trabajo para llegar a la Beta: qué falta, en qué orden y quién lo hac
 | **2. LLC y gratuita en EE. UU.** (René, 20/10/2026) | Constituir la LLC en Wyoming, pasarle todo lo que está a nombre de René (`legales/Traspaso a la LLC.md`) y validar el mercado con el público latino de EE. UU. | Empieza con TestFlight (iPhone) y prueba cerrada de Google Play (Android, mínimo 12 personas durante 14 días), y sigue abierta y gratuita en App Store y Google Play | LLC | Latinos en EE. UU. |
 | **3. Paga en EE. UU.** | Planes pagos (la tabla de planes ya está prevista) | App Store y Google Play, con el sistema de pagos de cada tienda | LLC | Abierto |
 
+- **⚠️ En evaluación (René, 21/10/2026): constituir la LLC ya y hacer la Beta a su nombre**, y pasar a la **versión paga en EE. UU. desde el día 90** de la Beta, para no pagar dos veces el traspaso de cuentas, dominio y marca. Consulta preparada: `legales/Consulta al abogado - LLC.md`. Hasta que René decida, la tabla de arriba sigue vigente.
 - **Por qué este orden:** la Beta necesita gente real que use la app 90 días y diga la verdad; la comunidad de René lo da y le tiene confianza. La tienda pública no da visibilidad a una app nueva sin marketing, y cada actualización pasaría por revisión.
 - **Qué valida y qué no la Beta Argentina:** valida el valor central y la retención. **No valida el mercado de EE. UU.**, para el que está diseñada la app («tú», recursos 988, público mayormente mexicano). Por eso existe la fase 3.
 - **La LLC no se constituye ahora:** tiene costos y obligaciones anuales aunque no facture (agente registrado, informe anual de Wyoming, número fiscal EIN, declaraciones informativas al IRS por dueño extranjero con multas altas si se omiten, y probablemente declararla en Argentina). **Se constituye cuando ocurra lo primero de esto:**
@@ -71,9 +72,9 @@ Se responden cuando se pueda; cada una desbloquea tareas.
 - [x] **Formato y país de la Beta** (18/10/2026): app web, en Argentina, a nombre de René, con su comunidad e iglesia. Ver «Estrategia».
 - [x] **Tamaño del grupo Beta Argentina** (18/10/2026): 20 a 50 personas adultas, con variedad de edades y de uso del teléfono.
 - [ ] **⚠️ El nombre de la marca** (hallazgo del 18/10/2026, ver línea 3): «SE FELIZ» está registrada en el INPI (Argentina) por otra persona, y «SÉ FELIZ AHORA» en la USPTO (EE. UU.) por una empresa. Decidir, con la opinión de un agente de marcas, si se sigue con «Sé Feliz» (negociando, o con otra estrategia) o si se busca otro nombre. **Hasta entonces: no invertir más en el nombre** (dominios, LLC con ese nombre, material impreso).
-- [ ] **Pantalla de las hojas:** versión clara o versión oscura (bosque y océano), o las dos según el modo día/noche del teléfono. Base44 no lo trae solo: se le pide al chat de Base44 que agregue los temas, y los colores de los dos temas ya están en el sistema de diseño. La imagen de fondo de las hojas necesita una versión por tema.
+- [x] **Pantalla de las hojas** (René, 21/10/2026): **versión clara en la Beta**; la oscura se evalúa para la versión paga.
 - [x] **Portada de la app** (18/10/2026): azul cian de la imagen de referencia; **aparece una sola vez, al terminar el onboarding**. Las aperturas siguientes entran directo a la pantalla de las hojas.
-- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2.
+- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2. **Depende del nombre definitivo** (René, 21/10/2026).
 - [x] **Notificaciones en la Beta** (18/10/2026): sí, con un servicio aparte (Progressier, OneSignal o Firebase) y la app en dominio propio. Solo avisos con fecha (se abrió la conversación con Albert, se abrió el cierre del mes) **y un recordatorio por semana** (4 por mes). En iPhone llegan solo si la app está agregada a la pantalla de inicio: se enseña en el encuentro de presentación.
 - [x] **Regla del recordatorio semanal** (18/10/2026): solo a quien **no abrió la app en los últimos 7 días**; como máximo uno por semana.
 - [x] **Redacción del recordatorio** (aprobado 20/10/2026, con la regla de unificación): varios mensajes cálidos que roten, sin culpa (ej.: «Sé Feliz sigue aquí cuando quieras volver») (Claude redacta, René aprueba). Unificarlo con el aviso de Mi camino §10.2 («te estamos esperando para retomar lo que decidiste»), para que la persona no reciba dos mensajes por lo mismo. **Borrador listo (20/10/2026):** `Sobre Propósito/Se_Feliz_Textos_Cortos_V1.md` §1, con una propuesta de regla: un solo aviso de inactividad por semana y, después del día 29, uno por mes durante 3 meses.
@@ -87,6 +88,7 @@ Juntar todas las decisiones de privacidad en un modelo de datos antes de constru
 - [ ] **Inventario de datos** (Claude propone, René decide): una tabla con cada tipo de dato (registros, notas de Pilares, Mis notas, diario, conversaciones, formulación, devoluciones, eventos del Gate, perfil), y para cada uno: dónde vive, quién lo ve, si sale a un tercero (OpenAI, Base44), cuánto se guarda y cómo se borra.
   - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre Datos y Privacidad/Se_Feliz_Inventario_de_Datos_V1.md`. Faltan las 13 decisiones de René de su §6.
 - [ ] **Entidades de Base44** con sus reglas de acceso por persona (Row Level Security) desde el primer diseño (Claude).
+  - **Borrador listo (21/10/2026):** `Sobre Datos y Privacidad/Se_Feliz_Tablas_de_Datos_V1.md`, 21 tablas con sus reglas de acceso y plazos de borrado. Falta la revisión de René y pasarlas a archivos de Base44 con la cuenta creada.
 - [ ] **Diario cifrado en el teléfono**, opción 1 (clave del diario), según Mi camino §4 «Cifrado del diario»: diseño técnico, flujo de creación de la clave y aviso de clave olvidada (Claude).
 - [ ] **Filtro en el teléfono** para la Caja de Reflexión y Entrega (Espiritualidad y Mi camino) y para el diario: una sola lista de patrones compartida entre servidor y app; `evaluarCajaEntrega()` deja de recibir texto (Claude).
 - [ ] **Tabla de planes** `server/planes.json` con todos los límites (excepcionales, mensajes, notas, Mis notas, llamadas con el Guía) (Claude).
@@ -121,7 +123,7 @@ Es lo que más tarda y no depende de nosotros.
   - [ ] **Preguntas para el abogado y el contador sobre la LLC:** cuándo conviene constituirla; cómo se declara en Argentina; obligaciones anuales reales; y si para la Beta Argentina (chica, con consentimiento firmado) alcanza con operar a nombre de René o conviene otra protección, dado que la app toca temas de crisis.
 - [ ] **Pedir a OpenAI la retención cero** de datos (PENDIENTES LEGALES 5a) (René, con borrador de Claude).
 - Los **pedidos a proveedores** y los **acuerdos de datos (DPA)** se hacen al crear las cuentas: ver línea 4, «Inicio de la construcción».
-- [ ] **Inscribir la base de datos** en el Registro Nacional de Bases de Datos de la AAIP, por TAD con Clave Fiscal nivel 2: gratuito y en línea. A nombre de René, antes de abrir la Beta, previa confirmación del abogado (René). En EE. UU. no hay registro equivalente.
+- [ ] **Inscribir la base de datos** en el Registro Nacional de Bases de Datos de la AAIP, por TAD con Clave Fiscal nivel 2: gratuito y en línea. A nombre de René, antes de abrir la Beta, previa confirmación del abogado (René). En EE. UU. no hay registro equivalente. **Cuándo (21/10/2026):** con las tablas cerradas y antes de que entre la primera persona real; durante la construcción solo hay datos de prueba.
 - [ ] **Política de privacidad, Términos y condiciones y consentimiento del onboarding** (mayores de 18), escritos en lenguaje claro, **para la Beta Argentina bajo ley argentina** (Claude redacta el borrador; Externo revisa). Las versiones para EE. UU. se hacen en la fase 3.
 - [ ] **LLC «Sé Feliz» en Wyoming:** no ahora; se dispara según «Estrategia». Cuando se dispare: constitución, EIN, cuenta bancaria, D-U-N-S y cuentas de desarrollador de Apple y Google a nombre de la LLC (René + Externo).
 - [ ] **⚠️ Marca «Sé Feliz»: consulta con un agente de la propiedad industrial (marcas)** (René busca al profesional; Claude arma el resumen). **Prioridad alta: decide el nombre de todo lo demás.**
@@ -139,6 +141,17 @@ Es lo que más tarda y no depende de nosotros.
     - Dominio `crecerenti.com`: **libre** (19/10/2026). `creceenti.com` (de la variante «Crece en ti») está registrado por otra persona.
     - EE. UU.: primer filtro de Claude sin marcas idénticas. Ojo: «Crecer» solo lo usan otros (un banco en Colombia, apps de crianza), por eso vale la combinación completa.
     - Falta: búsqueda de similares en el INPI («CRECER», «CRECE EN TI», «CRECIENDO») en las clases 9, 41, 42, 44 y 45; opinión del agente; búsqueda completa en la USPTO.
+  - **Análisis de marketing de «Crecer en ti» (21/10/2026):** fuerte por la doble lectura (algo crece en ti / crecer en Ti), el encaje con el bambú y el eco bíblico de «crecer en». Riesgos: se confunde con «creer en ti», no dice qué es la app (necesita frase: «cuerpo, mente y fe») y «algo crece en ti» también se dice de un embarazo. Se descartaron «Crecer por ti» y «Crecer por mí» como nombre (genéricos; «por mí» también es «me da igual»); sirven para campañas.
+  - **Nueva familia en evaluación (21/10/2026): «Crezco + …»**, en primera persona. Candidatas: **«Crezco en todo»** (crecer entero; eco de Efesios 4:15), **«Crezco contigo»**, «Crezco de raíz», «Crezco hoy». Evitar las que tienen género («Crezco entero»).
+    - INPI (consulta de René): «CREZCO» está concedida, marca mixta, **clases 29 y 30 (alimentos)**, de una empresa, vence en 2035. No son las clases de la app (9, 41, 42, 44, 45), pero el agente tiene que evaluar el riesgo de confusión y buscar «CREZCO» en las clases propias.
+  - **Se exploraron después (21/10/2026):** «Crezco en calma», «Crezco en paz», «Crezco en armonía», «En serenidad» («Crezco» solo: `crezco.com` es de una empresa inglesa de pagos; «En serenidad»: asociada a la Oración de la Serenidad de los grupos de recuperación y a funerarias).
+  - **René se inclina por «Crecer en Ti» (21/10/2026).** INPI, denominación exacta «CRECER EN TI»: sin registros. `crecerenti.com`: libre (RDAP sin registro).
+  - **Traducciones y parecidos (primer filtro de Claude, 21/10/2026, no exhaustivo; las bases públicas incluyen marcas vencidas):**
+    - EE. UU. compara marcas también traducidas: «Crecer en Ti» ≈ «Grow in You/Thee». No apareció ninguna marca «GROW IN YOU» ni «GROWING IN YOU».
+    - Lo más cercano en el mismo rubro: la app en inglés **«Grow: Christian Social App»** (Grow Faith Co.), red social cristiana. Una sola palabra común («Grow»); riesgo bajo a moderado, a evaluar por el agente.
+    - Con «CRECER» en EE. UU.: «CRECER» (CRECER ltd., cuadernos educativos, presentada el 30/08/2026), «CRECER FELIZ» (revistas), «VIVIR+SANAR+CRECER» (derivaciones médicas), «PENSAR ES CRECER» (software educativo). Ninguna es la frase completa.
+    - «Creer en ti»: frase muy usada, sin marca registrada encontrada en EE. UU.; «Crece en ti» es un curso en Hotmart.
+    - **Falta:** búsqueda de similares en el INPI («CRECER», «CREER EN TI») en las clases 9, 41, 42, 44 y 45, búsqueda completa en la USPTO con el agente, y registrar `crecerenti.com` (y, si está libre, `creerenti.com`).
   - **Respaldo:** «Crece de raíz».
   - **Descartadas:** «Siendo Feliz» y variantes de «Sé Feliz» (cercanas a las marcas existentes); «Crece» solo (muy usado: app CRECE, Crece Coaching); «Crece en felicidad»; «Vuela bien alto» (frase de despedida a fallecidos, tono opuesto a la marca); «Savia» (marca española de bienestar); «Crecer sí» (el dominio pierde la tilde, parecido a la app argentina Cresi); «Crece Plenamente» / «Crece en plenitud» (largas).
 - [ ] **Reservar el dominio y los nombres en redes** (René). **En pausa hasta resolver la marca** (es un gasto chico; si se quiere asegurar `sefelizapp.com`, el riesgo es perder unos US$15 si cambia el nombre).
@@ -152,13 +165,14 @@ Es lo que más tarda y no depende de nosotros.
 
 ## Línea 4 — Construcción en Base44 (Etapa B)
 
-- [ ] **Inicio de la construcción** (decidido por René, 20/10/2026): Claude avisa cuando las fundaciones estén listas para empezar el código, la migración y las conexiones con Base44, Pinecone y OpenAI. Recién entonces René:
+- [ ] **Inicio de la construcción** — **señal dada el 21/10/2026** (decidido por René, 20/10/2026): Claude avisa cuando las fundaciones estén listas para empezar el código, la migración y las conexiones con Base44, Pinecone y OpenAI. Recién entonces René:
   - [ ] crea la cuenta de Base44 (hoy no existe, a propósito);
   - [ ] manda los **pedidos a proveedores** con los borradores de `Sobre Datos y Privacidad/Pedidos a proveedores.md`: Pinecone (¿guardan los vectores de consulta?) y Base44 (acceso de su personal, copias de seguridad, región, DPA). Guarda las respuestas con fecha en legales;
   - [ ] acepta o firma en línea los **acuerdos de datos (DPA)** de Base44, OpenAI y Pinecone, a su nombre, y guarda los PDF con fecha (no hace falta firma digital certificada).
   - Las cuentas de Pinecone y OpenAI ya existen (se usaron para cargar la Biblia y para el servidor de prueba); si René quiere, esos dos pasos se pueden adelantar.
 
 - [ ] **Confirmar la cuenta y el plan de Base44**, y si su límite de pedidos cubre las funciones propias (René + Claude).
+  - **Dato (21/10/2026, a confirmar en base44.com/pricing):** las funciones del servidor, el dominio propio (necesario para los avisos) y la conexión con GitHub empiezan en el plan **Builder** (unos US$40 por mes en pago anual, o ~US$50 mes a mes). Se puede crear la cuenta en el plan gratuito y pasar a Builder cuando se porte el servidor.
 - [ ] **Portar `server/main.ts`** a una Backend Function, con la verificación de usuario `base44.auth.me()` (Claude).
 - [ ] **Fijar la versión del SDK de OpenAI** y resolver los 2 errores de tipos que ya existen (Claude).
 - [ ] **Aplicar la identidad visual** (tokens y prompt de tema para Base44) (Claude).
@@ -233,6 +247,10 @@ No se trabaja ahora; se anota para no perderlo.
 
 | Fecha | Qué se completó |
 |---|---|
+| 21/10/2026 | Consulta al abogado para constituir la LLC ya (Beta a su nombre, paga en EE. UU. desde el día 90). |
+| 21/10/2026 | Nombre: René se inclina por «Crecer en Ti»; INPI exacto sin registros, `crecerenti.com` libre; primer filtro de traducciones y parecidos sin conflictos directos. |
+| 21/10/2026 | Nombre: análisis de «Crecer en ti»; nueva familia «Crezco + …» («Crezco en todo», «Crezco contigo»); «CREZCO» registrada en el INPI solo en clases 29 y 30. |
+| 21/10/2026 | **Inicio de la construcción** (René): crea la cuenta de Base44. Borrador de las tablas de datos. Tema claro para la Beta. |
 | 21/10/2026 | Filtro nuevo del Gate en el servidor con su test; decisiones del inventario (nombre, 15 respuestas, analítica, Meet, inscripciones, registros técnicos con resumen mensual, administrador); pantalla de avisos del onboarding. |
 | 21/10/2026 | Banco de frases del Gate y medición; Plan §5 corregido; onboarding alineado; guion del encuentro de presentación. |
 | 21/10/2026 | Recursos de ayuda de Argentina verificados y cargados en el servidor. |
