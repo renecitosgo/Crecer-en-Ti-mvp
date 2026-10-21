@@ -177,7 +177,7 @@ Es lo que más tarda y no depende de nosotros.
   - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre la Ayuda/Se_Feliz_Fichas_de_Ayuda_V1.md`, 46 fichas (15 generales, 13 comunes a los Pilares, 7 propias de cada Pilar y 11 de Mi camino). Decidido (21/10/2026): conversaciones 90 días; llamada con el Guía de 5 minutos que se extiende ante una situación de riesgo. **Queda pendiente hasta el nombre definitivo:** canal de reclamos, sugerencias, comentarios y problemas, con teléfono y correo.
 - [ ] **Revisión de los 948 mensajes premoldeados** (René).
 - [ ] **Fichas de parámetros:** terminar la revisión de los lotes y pasar los cambios aprobados a la Planilla del Hábito (René revisa; Claude pasa).
-- [ ] **Recursos de ayuda de Argentina** completos y verificados con fecha: hoy están 137, 102 y 144; faltan re-verificar el Centro de Asistencia al Suicida, SEDRONAR y el 911 (Claude). Los de México y EE. UU. se completan para la fase 3.
+- [x] **Recursos de ayuda de Argentina** completos y verificados con fecha (21/10/2026), en `server/recursos-ayuda.json`: 0800-999-0091, CAS (135 / 0800 345 1435), SEDRONAR 141, 107, 911, 137, 102 y 144. **Regla (René, 21/10/2026): solo números nacionales**, nunca locales, porque la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza. Los de México y EE. UU. se completan para la fase 2.
   - **20/10/2026:** sumar al Gate la **Línea nacional de urgencias en salud mental 0800-999-0091** (24 h; fuente: Ministerio de Salud, 2025) como primer recurso, y el **107** para emergencias médicas.
 - [ ] **Protocolo de crisis del Guía adaptado a Argentina** (Claude propone, René aprueba).
   - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre el Guía/Se_Feliz_Protocolo_Crisis_Guia_AR_V1.md`, 10 pasos basados en las recomendaciones del Ministerio de Salud (2025). Falta: aprobación de René, revisión de un profesional de salud mental, y la preparación de su §2 (curso de PAP, red de derivación, persona de apoyo).
@@ -231,6 +231,7 @@ No se trabaja ahora; se anota para no perderlo.
 
 | Fecha | Qué se completó |
 |---|---|
+| 21/10/2026 | Recursos de ayuda de Argentina verificados y cargados en el servidor. |
 | 21/10/2026 | Revisión de género cerrada: 84 textos pasados a forma neutra en tarjetas, mensajes premoldeados, planillas, onboarding, Interfaz y servidor. |
 | 21/10/2026 | Decidido: conversaciones 90 días; llamada con el Guía de 5 minutos, extensible ante riesgo; canales de contacto en pausa hasta el nombre. |
 | 20/10/2026 | Borrador de las fichas de ayuda (línea 5). |

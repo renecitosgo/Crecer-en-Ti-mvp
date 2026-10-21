@@ -4594,3 +4594,11 @@ Pedido de René: revisar todos los textos y pasarlos a forma neutra donde haga f
 - Instrucciones para el LLM: «el usuario» → «la persona» en Fichas de Definición, Planilla _5 y el prompt de `server/main.ts` («La persona escribió:»). **Pendiente de René:** hacer el commit de `server/main.ts` en git.
 - Interfaz §7.3: el 988 se reemplazó por los recursos de Argentina y la referencia al protocolo del Guía.
 - No se tocaron: adjetivos que concuerdan con una cosa («un día tranquilo», «un corazón agradecido»), «personas queridas», las notas históricas de René (columna M) ni las Leyendas. Copias previas de las planillas en sus carpetas HISTORIAL, «(antes de género 21-10)».
+
+### 21/10/2026 (cont.) — Recursos de ayuda de Argentina verificados
+
+`server/recursos-ayuda.json`, Argentina, categoría autolesión, en este orden: **Línea nacional de urgencias en salud mental 0800-999-0091** (gratuita, 24 h; argentina.gob.ar/dispositivo-0800), **CAS** 135 gratuita y 0800 345 1435 o (011) 5275-1135 desde todo el país (asistenciaalsuicida.org.ar), **SEDRONAR 141** (gratuita y anónima, todo el país; argentina.gob.ar/node/9653), **107** emergencias médicas (SAME en CABA) y **911**. El 911 de las otras categorías también quedó verificado. Todos con fuente y fecha 2026-10-21. Se mantiene el formato del archivo y los tests (`obtenerRecursos("AR")` sigue trayendo el CAS). Pendiente antes de la Beta: confirmar el número de emergencias médicas de la localidad de la comunidad y el horario del CAS. Actualizados también el protocolo del Guía (§2) y la ficha de ayuda G7. **René:** commit de `server/recursos-ayuda.json`, `BITACORA.md` y `Camino a la Beta.md`.
+
+### 21/10/2026 (cont.) — Solo números nacionales
+
+René: la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza; **solo se muestran números nacionales**, nunca locales. Se quitó la aclaración «SAME en CABA» del 107 y se usó el nombre oficial de la **Línea Nacional de Orientación y Apoyo en la Urgencia de Salud Mental (0800-999-0091)**: confidencial, 24 h, 365 días; escucha, orientación, evaluación de riesgo y, cuando corresponde, activación de emergencias, derivación y seguimiento. Pendiente de René: si el CAS (asociación civil de Buenos Aires) se mantiene o se quita.

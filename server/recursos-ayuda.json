@@ -1,0 +1,53 @@
+{
+  "_acerca": "Recursos de ayuda que muestra el Gate de Contención, por país (código ISO de 2 letras, el que eligió la persona al registrarse) y por categoría de riesgo. Es un archivo de DATOS, no de código: se actualiza sin tocar main.ts. En Base44 se convierte en una entidad/tabla que se lee al momento de responder. Cada recurso lleva fuente y fecha de verificación; 'pendiente' = cargado antes del 15/10/2026 y todavía sin re-verificar. Argentina re-verificada completa el 21/10/2026. Regla (René, 21/10/2026): solo números nacionales, nunca locales. Si un país o una categoría no está, se usa 'internacional'.",
+  "categorias": ["autolesion", "violencia_hacia_otros", "violencia_sufrida"],
+  "paises": {
+    "US": {
+      "autolesion": [
+        { "nombre": "988 Suicide & Crisis Lifeline", "contacto": "Llama o manda SMS al 988, o chat en 988lifeline.org", "fuente": "https://www.cdc.gov/howrightnow/get-help", "verificado": "2026-10-15" },
+        { "nombre": "Crisis Text Line", "contacto": "Envía 'HOME' al 741741", "fuente": "", "verificado": "pendiente" }
+      ],
+      "violencia_hacia_otros": [
+        { "nombre": "National Parent Helpline (para madres, padres y familias)", "contacto": "1-855-427-2736 (llamada, texto o chat, 24 h, en español)", "fuente": "https://parentsanonymous.org/helpline/sample-helpline/", "verificado": "2026-10-15" },
+        { "nombre": "Childhelp National Child Abuse Hotline", "contacto": "1-800-422-4453 (para español, marca 1; también por texto)", "fuente": "https://www.cdc.gov/howrightnow/get-help", "verificado": "2026-10-15" },
+        { "nombre": "Emergencias", "contacto": "911", "fuente": "", "verificado": "2026-10-15" }
+      ],
+      "violencia_sufrida": [
+        { "nombre": "National Domestic Violence Hotline", "contacto": "800-799-7233 (para español, marca 2) o envía START al 88788", "fuente": "https://www.cdc.gov/howrightnow/get-help", "verificado": "2026-10-15" },
+        { "nombre": "Childhelp (si eres menor de edad)", "contacto": "1-800-422-4453 (para español, marca 1)", "fuente": "https://www.cdc.gov/howrightnow/get-help", "verificado": "2026-10-15" },
+        { "nombre": "Emergencias", "contacto": "911", "fuente": "", "verificado": "2026-10-15" }
+      ]
+    },
+    "AR": {
+      "autolesion": [
+        { "nombre": "Línea Nacional de Orientación y Apoyo en la Urgencia de Salud Mental", "contacto": "0800-999-0091 (confidencial, las 24 horas, los 365 días)", "fuente": "https://www.argentina.gob.ar/dispositivo-0800", "verificado": "2026-10-21" },
+        { "nombre": "Centro de Asistencia al Suicida (CAS)", "contacto": "135 (gratuita) · 0800 345 1435 o (011) 5275-1135 desde todo el país", "fuente": "https://www.asistenciaalsuicida.org.ar", "verificado": "2026-10-21" },
+        { "nombre": "SEDRONAR, Línea 141 (consumos problemáticos)", "contacto": "141 (gratuita y anónima, desde todo el país)", "fuente": "https://www.argentina.gob.ar/node/9653", "verificado": "2026-10-21" },
+        { "nombre": "Emergencias médicas", "contacto": "107", "fuente": "https://buenosaires.gob.ar/same", "verificado": "2026-10-21" },
+        { "nombre": "Emergencias", "contacto": "911", "fuente": "https://buenosaires.gob.ar/gcaba_historico/justiciayseguridad/emergencias/contacto", "verificado": "2026-10-21" }
+      ],
+      "violencia_hacia_otros": [
+        { "nombre": "Línea 137 (violencia familiar y sexual, 24 h)", "contacto": "137", "fuente": "https://www.argentina.gob.ar/abusosexualinfantil", "verificado": "2026-10-15" },
+        { "nombre": "Línea 102 (niñas, niños y adolescentes)", "contacto": "102 (gratuita y confidencial)", "fuente": "https://www.argentina.gob.ar/abusosexualinfantil", "verificado": "2026-10-15" },
+        { "nombre": "Emergencias", "contacto": "911", "fuente": "https://buenosaires.gob.ar/gcaba_historico/justiciayseguridad/emergencias/contacto", "verificado": "2026-10-21" }
+      ],
+      "violencia_sufrida": [
+        { "nombre": "Línea 144 (orientación ante situaciones de violencia)", "contacto": "144", "fuente": "https://www.argentina.gob.ar/abusosexualinfantil", "verificado": "2026-10-15" },
+        { "nombre": "Línea 137 (violencia familiar y sexual, 24 h)", "contacto": "137", "fuente": "https://www.argentina.gob.ar/abusosexualinfantil", "verificado": "2026-10-15" },
+        { "nombre": "Línea 102 (si eres menor de edad)", "contacto": "102", "fuente": "https://www.argentina.gob.ar/abusosexualinfantil", "verificado": "2026-10-15" },
+        { "nombre": "Emergencias", "contacto": "911", "fuente": "https://buenosaires.gob.ar/gcaba_historico/justiciayseguridad/emergencias/contacto", "verificado": "2026-10-21" }
+      ]
+    }
+  },
+  "internacional": {
+    "autolesion": [
+      { "nombre": "Directorio internacional de líneas de ayuda", "contacto": "findahelpline.com", "fuente": "", "verificado": "pendiente" }
+    ],
+    "violencia_hacia_otros": [
+      { "nombre": "Directorio internacional de líneas de ayuda", "contacto": "findahelpline.com", "fuente": "", "verificado": "pendiente" }
+    ],
+    "violencia_sufrida": [
+      { "nombre": "Directorio internacional de líneas de ayuda", "contacto": "findahelpline.com", "fuente": "", "verificado": "pendiente" }
+    ]
+  }
+}
