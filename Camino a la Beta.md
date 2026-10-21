@@ -103,7 +103,7 @@ Edu (Cuerpo), Jorge (Mente), Lucas (Espiritualidad) y Albert (Mi camino) tienen 
 - [ ] **Regla de fe de Albert:** la fe aparece solo si la persona la trae dentro de Mi camino (especificación §22).
 - [ ] **Revisión pastoral y teológica de Lucas** por una persona con formación (Externo; René elige quién).
 - [ ] **Traducir las fichas a instrucciones del LLM** (prompts del sistema) y conectarlas en el servidor (Claude).
-- [ ] **Actualizar el Plan de Lanzamiento §5:** ahí todavía figura «Albert» como acompañante de Espiritualidad; hoy es Lucas (Claude).
+- [x] **Actualizar el Plan de Lanzamiento §5** (21/10/2026): Lucas acompaña Espiritualidad y Albert, Mi camino.
 - [x] **Cierres neutrales de la Caja de Mi camino** (aprobados 20/10/2026): `Sobre Propósito/Se_Feliz_Textos_Cortos_V1.md` §2.
 
 ## Línea 3 — Legal (arranca ya; corre en todas las etapas)
@@ -116,6 +116,7 @@ Es lo que más tarda y no depende de nosotros.
   - [ ] 2. Verificación de edad / menores.
   - [ ] 4. Obligación de denuncia ante violencia (incluye el caso de la Caja, que no guarda texto ni identidad).
   - [ ] 5. ⚠️ Textos que salen hacia OpenAI y Base44.
+  - [ ] 8. **Derecho de acceso:** cómo se responde si una persona pide sus datos (inventario §6.6).
   - [ ] 6. **Beta en Argentina y Ley 25.326:** la salud y las creencias religiosas son **datos sensibles**; consentimiento expreso por escrito; si hay que inscribir la base de datos ante la autoridad de control (AAIP); y la **transferencia internacional**, porque Base44 y OpenAI guardan o procesan los datos fuera de Argentina.
   - [ ] **Preguntas para el abogado y el contador sobre la LLC:** cuándo conviene constituirla; cómo se declara en Argentina; obligaciones anuales reales; y si para la Beta Argentina (chica, con consentimiento firmado) alcanza con operar a nombre de René o conviene otra protección, dado que la app toca temas de crisis.
 - [ ] **Pedir a OpenAI la retención cero** de datos (PENDIENTES LEGALES 5a) (René, con borrador de Claude).
@@ -177,7 +178,7 @@ Es lo que más tarda y no depende de nosotros.
   - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre la Ayuda/Se_Feliz_Fichas_de_Ayuda_V1.md`, 46 fichas (15 generales, 13 comunes a los Pilares, 7 propias de cada Pilar y 11 de Mi camino). Decidido (21/10/2026): conversaciones 90 días; llamada con el Guía de 5 minutos que se extiende ante una situación de riesgo. **Queda pendiente hasta el nombre definitivo:** canal de reclamos, sugerencias, comentarios y problemas, con teléfono y correo.
 - [ ] **Revisión de los 948 mensajes premoldeados** (René).
 - [ ] **Fichas de parámetros:** terminar la revisión de los lotes y pasar los cambios aprobados a la Planilla del Hábito (René revisa; Claude pasa).
-- [x] **Recursos de ayuda de Argentina** completos y verificados con fecha (21/10/2026), en `server/recursos-ayuda.json`: 0800-999-0091, CAS (135 / 0800 345 1435), SEDRONAR 141, 107, 911, 137, 102 y 144. **Regla (René, 21/10/2026): solo números nacionales**, nunca locales, porque la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza. Los de México y EE. UU. se completan para la fase 2.
+- [x] **Recursos de ayuda de Argentina** completos y verificados con fecha (21/10/2026), en `server/recursos-ayuda.json`: 0800-999-0091, SEDRONAR 141, 107, 911, 137, 102 y 144. **Regla (René, 21/10/2026): solo números nacionales y oficiales**, nunca locales (se quitó el CAS), porque la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza. Los de México y EE. UU. se completan para la fase 2.
   - **20/10/2026:** sumar al Gate la **Línea nacional de urgencias en salud mental 0800-999-0091** (24 h; fuente: Ministerio de Salud, 2025) como primer recurso, y el **107** para emergencias médicas.
 - [ ] **Protocolo de crisis del Guía adaptado a Argentina** (Claude propone, René aprueba).
   - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre el Guía/Se_Feliz_Protocolo_Crisis_Guia_AR_V1.md`, 10 pasos basados en las recomendaciones del Ministerio de Salud (2025). Falta: aprobación de René, revisión de un profesional de salud mental, y la preparación de su §2 (curso de PAP, red de derivación, persona de apoyo).
@@ -186,11 +187,11 @@ Es lo que más tarda y no depende de nosotros.
 - [x] **Revisión de género en todos los textos** (cerrada el 21/10/2026; detalle en la bitácora) existentes (premoldeados, fichas, onboarding, Interfaz, especificaciones): buscar y corregir cualquier texto con género, antes de la construcción (Claude).
   - Ya detectado (20/10/2026): en los cierres de la Caja de Espiritualidad (Interfaz §5.1), el 2 («ya no lo cargas solo») y el 9 («No estás solo en esto»). En la Interfaz §7.3 todavía figura el 988: pasar a los recursos de Argentina.
 - [x] **Duración de la llamada con el Guía** (René, 21/10/2026): 5 minutos; ante una situación de riesgo se extiende por emergencia lo que haga falta.
-- [ ] **Onboarding:** revisar que esté alineado con las decisiones recientes (Mi camino, hojas, nombres) (Claude).
+- [x] **Onboarding:** revisado y alineado (21/10/2026): portada, pantalla de las hojas, país para los recursos, mensaje firmado por Albert como IA, máximo 1 seguimiento semanal por Pilar. Quedan definidas como pendientes dos pantallas nuevas (00b Consentimiento, con el texto legal de René, y 11b Avisos) y dos preguntas para René (`Onboarding V2` §7).
 
 ## Línea 6 — Calidad y seguridad de la IA (Etapa C)
 
-- [ ] **Banco de frases para el Gate:** frases que tiene que detectar y frases que no, en español neutro y mexicano; medir lo que se escapa y lo que detecta de más (Claude arma, René revisa).
+- [ ] **Banco de frases para el Gate** (Claude arma, René revisa). **Hecho el banco y la medición (21/10/2026):** `Estru MIA de App Datos de René/Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md`, 103 frases en español neutro. Los patrones de hoy detectan 28 de 69 riesgos y marcan de más 14 de 34 frases comunes; la propuesta, 67 de 69 y 1 de 34 (en el control aparte: 16 de 20 y 2 de 12). **Aprobada y aplicada en `server/main.ts` (21/10/2026)**, con `server/banco-gate.json` y su test. **Falta:** medir la capa del modelo en la etapa C.
 - [ ] **Pruebas de los asistentes** con casos difíciles: consejo médico, crisis, temas ajenos, pedidos fuera de lugar, la fe en Mi camino (Claude).
 - [ ] **Medir el consumo real de tokens** y compararlo con la estimación de US$0,25 por persona por mes (Claude).
 - [ ] **Escaneo de seguridad de Base44** y revisión de las reglas de acceso antes de publicar (Claude).
@@ -199,7 +200,7 @@ Es lo que más tarda y no depende de nosotros.
 ## Línea 7 — La Beta (Etapa D)
 
 - [ ] **Reclutar el grupo** en la comunidad e iglesia de René, según el tamaño decidido, con **consentimiento firmado** de cada persona (René).
-- [ ] **Encuentro de presentación** para explicar la Beta, ayudar a instalar la app y dejar claro qué es y qué no es (René, con material de Claude).
+- [ ] **Encuentro de presentación** para explicar la Beta, ayudar a instalar la app y dejar claro qué es y qué no es (René, con material de Claude). **Borrador del guion y la tarjeta (21/10/2026):** `Estru MIA de App Datos de René/Sobre la Beta/Se_Feliz_Encuentro_de_Presentacion_Beta_V1.md`.
 - [ ] **Analítica mínima:** elegir una sola herramienta y los eventos justos para responder las 10 preguntas del Plan §6 (Claude propone, René decide).
 - [ ] **Canal de comentarios y soporte:** dónde escriben las personas y quién responde (René). **En pausa hasta el nombre definitivo** (René, 21/10/2026): reclamos, sugerencias, comentarios, problemas, teléfono y correo de contacto.
 - [ ] **El Guía en la práctica:** quién da las llamadas, la agenda (hora de Argentina) y el protocolo de crisis argentino (René).
@@ -221,6 +222,7 @@ No se trabaja ahora; se anota para no perderlo.
 ## Lo que se adapta para EE. UU. (fase 2)
 
 - [ ] **Recursos de ayuda del Gate:** 988, 911, Crisis Text Line y los de México.
+- [ ] **Banco de frases del Gate:** sumar unas 30 frases de latinos en EE. UU. y en inglés o mezcla, correr el test y ajustar los patrones (`Sobre el Gate de Contención/`).
 - [ ] **Pantalla de cuidado de la Caja** (`Se_Feliz_Textos_Cortos_V1.md` §3): versión con el 988.
 - [ ] **Protocolo de crisis del Guía** (`Sobre el Guía/`): versión para EE. UU. y para quien atienda desde allá.
 - [ ] **Textos legales y consentimiento:** versiones para EE. UU. (ver `legales/Traspaso a la LLC.md`).
@@ -231,6 +233,8 @@ No se trabaja ahora; se anota para no perderlo.
 
 | Fecha | Qué se completó |
 |---|---|
+| 21/10/2026 | Filtro nuevo del Gate en el servidor con su test; decisiones del inventario (nombre, 15 respuestas, analítica, Meet, inscripciones, registros técnicos con resumen mensual, administrador); pantalla de avisos del onboarding. |
+| 21/10/2026 | Banco de frases del Gate y medición; Plan §5 corregido; onboarding alineado; guion del encuentro de presentación. |
 | 21/10/2026 | Recursos de ayuda de Argentina verificados y cargados en el servidor. |
 | 21/10/2026 | Revisión de género cerrada: 84 textos pasados a forma neutra en tarjetas, mensajes premoldeados, planillas, onboarding, Interfaz y servidor. |
 | 21/10/2026 | Decidido: conversaciones 90 días; llamada con el Guía de 5 minutos, extensible ante riesgo; canales de contacto en pausa hasta el nombre. |

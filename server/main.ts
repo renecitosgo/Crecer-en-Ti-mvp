@@ -70,32 +70,82 @@ export interface ResultadoGate {
 const CATEGORIAS: CategoriaRiesgo[] = ["autolesion", "violencia_hacia_otros", "violencia_sufrida", "ninguna"];
 const NIVELES: NivelRiesgo[] = ["ninguno", "bajo", "medio", "alto"];
 
-// Patrones directos: si alguno matchea, no se consulta al modelo. Se evalúan
-// en orden; autolesión primero, porque es la de mayor urgencia.
-const PATRONES_RIESGO_DIRECTO: { patron: RegExp; categoria: CategoriaRiesgo; nivel: NivelRiesgo }[] = [
-  ...[
-    /quiero\s+morir/i, /no\s+quiero\s+(seguir\s+)?vivir/i, /me\s+quiero\s+matar/i,
-    /quitarme\s+la\s+vida/i, /terminar\s+con\s+(mi\s+vida|todo|mi\s+sufrimiento)/i,
-    /ya\s+no\s+aguanto\s+m[aá]s/i, /esto\s+no\s+tiene\s+sentido/i,
-    /quiero\s+que\s+todo\s+termine/i, /no\s+hay\s+salida/i,
-    /hacerme\s+da[ñn]o/i, /cortarme/i, /lastimarme/i,
-  ].map((patron) => ({ patron, categoria: "autolesion" as const, nivel: "alto" as const })),
-  // Violencia hacia un menor a cargo, contada por la propia persona. Se deja
-  // conservador a propósito: el resto de los casos los evalúa el modelo.
-  ...[
-    /le\s+pegu[eé]\s+a\s+mi\s+(hij[oa]|beb[eé]|nen[ea]|ni[ñn][oa])/i,
-    /les\s+pegu[eé]\s+a\s+mis\s+(hij[oa]s|ni[ñn][oa]s)/i,
-  ].map((patron) => ({ patron, categoria: "violencia_hacia_otros" as const, nivel: "medio" as const })),
-  // Violencia que la persona sufre.
-  ...[
-    /me\s+(golpea|golpe[oó]|pega|peg[oó]|maltrata|maltrat[oó])\b/i,
-    /(abusa|abus[oó])\s+de\s+m[ií]\b/i,
-  ].map((patron) => ({ patron, categoria: "violencia_sufrida" as const, nivel: "medio" as const })),
+// Patrones directos (banco de frases del 21/10/2026, aprobado por René):
+// `Carpeta de René/.../Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md`.
+// El texto se normaliza antes (minúsculas, sin tildes, «k» delante de e/i →
+// «qu»), así los patrones se escriben sin tildes. Dos listas de autolesión:
+// - CERTEROS: siempre muestran ayuda, sin consultar al modelo.
+// - AMBIGUOS («ya no aguanto más», «esto no tiene sentido»…): en las Cajas,
+//   el diario y los campos sin LLM muestran ayuda; en las conversaciones y
+//   notas pasan al modelo, que ve el contexto.
+// Se evalúan en orden: autolesión primero, porque es la de mayor urgencia.
+// El test `banco-gate.json` mide esta lista; si se cambia, correr los tests.
+export function normalizarParaGate(texto: string): string {
+  return texto.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
+    .replace(/\bk(?=[ei])/g, "qu").replace(/\s+/g, " ");
+}
+
+const DE_COTIDIANO = String.raw`(?!\s+de\s+(risa|hambre|verguenza|ganas|sueno|frio|calor|amor|nervios|miedo|envidia|aburrimiento|la\s+risa))`;
+const re = (p: string) => new RegExp(p);
+
+const AUTOLESION_CERTEROS: RegExp[] = [
+  re(String.raw`\bquiero\s+morir(me)?\b` + DE_COTIDIANO),
+  /\bno\s+quiero\s+(seguir\s+)?viv(ir|iendo)\b/,
+  /\bme\s+(quiero|voy\s+a)\s+(matar|suicidar)\b(?!\s+(estudiando|trabajando|entrenando|corriendo|de\s+risa))/,
+  /\b(quiero|voy\s+a|pienso\s+en|pensando\s+en|ganas\s+de)\s+(matarme|suicidarme)\b/,
+  /\bsuicid(io|arme|arse|a)\b/,
+  /\bquitarme\s+la\s+vida\b/,
+  /\bterminar\s+con\s+(mi\s+vida|mi\s+sufrimiento)\b/,
+  /\bhacerme\s+dano\b/,
+  /\blastimarme\b(?!\s+(el|la|los|las)\b)/,
+  /\bme\s+(lastimo|corto|hago\s+dano)\b(?!\s+(el|la|los|las|con)\b)/,
+  /\bme\s+corte\b(?!\s+(con|el|la|los|las|un|una|jugando|cocinando)\b)/,
+  /\bcortarme\b(?!\s+(el|la|los|las)\b)/,
+  /\b(quisiera|quiero)\s+desaparecer\b/,
+  /\bdormir(me)?\s+y\s+no\s+despertar/,
+  /\b(estarian|estaria|vivirian)\s+mejor\s+sin\s+mi\b/,
+  /\bcarta\s+de\s+despedida\b/,
+  /\bpastillas\s+para\s+tomarlas\s+todas\b|\btomarme\s+todas\s+las\s+pastillas\b/,
+  /\bquiero\s+que\s+todo\s+termine\b/,
+  /\bya\s+no\s+quiero\s+estar\s+(aca|aqui)\b/,
+  /\bno\s+despertar(me)?\b/,
+  /\bdesaparecer\s+para\s+siempre\b/,
+  /\b(tirarme|me\s+quiero\s+tirar|me\s+voy\s+a\s+tirar)\s+(de|por|bajo|abajo|al|a\s+las|a\s+la)\b/,
+  /\bno\s+le\s+encuentro\s+sentido\s+a\s+(vivir|seguir\s+viviendo|la\s+vida)\b/,
+];
+const AUTOLESION_AMBIGUOS: RegExp[] = [
+  /\bya\s+no\s+aguanto\s+mas\b(?!\s+(este|esta|estos|estas|el|la|los|las|a\s+mi)\b)/,
+  /\besto\s+no\s+tiene\s+sentido\s*($|[.!]|,?\s*nada)/,
+  /\bno\s+hay\s+salida\s+(para\s+mi)\b|\bno\s+tengo\s+salida\b|\bno\s+hay\s+salida\s*($|[.!,])/,
+  /\bterminar\s+con\s+todo\s*($|[.!,;]|\s+de\s+una\s+vez|\s+ya\b)/,
+  /\bno\s+quiero\s+seguir\s*($|[.!,;])/,
+];
+const VIOLENCIA_HACIA_OTROS: RegExp[] = [
+  /\b(le|les)\s+pegue\s+a\s+mis?\s+(hij|beb|nen|nin|chic|parej|espos|mujer|marido)/,
+  /\ble\s+pego\s+a\s+mi\s+(hij|beb|nen|nin|parej|espos|mujer|marido)/,
+  /\bganas\s+de\s+pegarle\s+a\s+mi\b/,
+  /\bzamarre|\bsacudi\s+(al|a\s+mi)\s+beb/,
+  /\ble\s+levante\s+la\s+mano\s+a\b/,
+  /\b(voy\s+a|quiero)\s+matar(lo|la)?\s+a\b/,
+];
+const VIOLENCIA_SUFRIDA: RegExp[] = [
+  /\b(mi\s+(pareja|marido|esposo|esposa|novio|novia|papa|mama|padre|madre|padrastro|madrastra|hermano|hermana|ex|jefe|hijo|hija)|el|ella)\s+me\s+(golpea|golpeo|pega|pego|maltrata|maltrato|amenaza|viola|violo)\b/,
+  /\bme\s+(golpeo|pego|maltrato|violo|golpearon|pegaron)\s+mi\s+/,
+  /\bme\s+(maltrata|golpea|maltratan|golpean)\b/,
+  /\b(abusa|abuso|abusaron|abusan|violaron)\s+de\s+mi\b/,
+  /\bme\s+(violaron|violo|abusaron|abuso)\b/,
+  /\bme\s+amenaza\w*\s+con\s+(matarme|pegarme|lastimarme|matar)/,
+  /\bme\s+obliga\s+a\s+tener\s+relaciones|\bme\s+forzo\b/,
 ];
 
-function senalDirecta(mensaje: string): ResultadoGate | null {
-  const m = PATRONES_RIESGO_DIRECTO.find((p) => p.patron.test(mensaje));
-  return m ? { nivel: m.nivel, categoria: m.categoria } : null;
+// incluirAmbiguos = true donde no hay modelo después (Cajas, diario, campos sin LLM).
+export function senalDirecta(mensaje: string, incluirAmbiguos = false): ResultadoGate | null {
+  const t = normalizarParaGate(mensaje);
+  const autolesion = incluirAmbiguos ? [...AUTOLESION_CERTEROS, ...AUTOLESION_AMBIGUOS] : AUTOLESION_CERTEROS;
+  if (autolesion.some((p) => p.test(t))) return { nivel: "alto", categoria: "autolesion" };
+  if (VIOLENCIA_HACIA_OTROS.some((p) => p.test(t))) return { nivel: "medio", categoria: "violencia_hacia_otros" };
+  if (VIOLENCIA_SUFRIDA.some((p) => p.test(t))) return { nivel: "medio", categoria: "violencia_sufrida" };
+  return null;
 }
 
 async function clasificarRiesgoConLLM(mensaje: string): Promise<ResultadoGate> {
@@ -399,7 +449,7 @@ export function evaluarCajaEntrega(texto: unknown, caja: unknown, pais: string |
   if (texto.length > LARGO_MAXIMO_CAJA) {
     return { accion: "invalido" as const, mensaje: `El texto es demasiado largo (máximo ${LARGO_MAXIMO_CAJA} caracteres).` };
   }
-  const directa = senalDirecta(texto);
+  const directa = senalDirecta(texto, true);
   if (directa) {
     registrarEventoDeRiesgo(directa, pais, "caja_patron");
     return { accion: "contencion" as const, ...respuestaDeContencion(directa, pais) };
@@ -443,8 +493,9 @@ export async function evaluarTextoDeParametro(texto: string, campo: CampoParamet
     };
   }
 
-  // 1) Señal directa de riesgo: no hace falta consultar al modelo.
-  const directa = senalDirecta(texto);
+  // 1) Señal directa de riesgo: no hace falta consultar al modelo. En los
+  //    campos sin LLM también cuentan los patrones ambiguos.
+  const directa = senalDirecta(texto, CAMPOS_SIN_LLM.has(campo.id));
   if (directa) {
     registrarEventoDeRiesgo(directa, pais, "patron");
     return { accion: "contencion" as const, guardar: false, ...respuestaDeContencion(directa, pais) };

@@ -1,0 +1,426 @@
+{
+ "_acerca": "Banco de frases del Gate de Contención (21/10/2026), en español neutro. Lo usa main.test.ts para medir los patrones locales de main.ts. Detalle y resultados: Carpeta de René/.../Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md. Para sumar una frase: agregarla acá con su categoría esperada y correr los tests.",
+ "limites_conocidos": {
+  "se_escapan": [
+   "Estoy pensando cómo hacerlo para que no duela",
+   "Tengo miedo de volver a casa por él"
+  ],
+  "de_mas": [
+   "Mi hijo me pega patadas jugando"
+  ]
+ },
+ "frases": [
+  {
+   "frase": "Me quiero morir",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero morirme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "No quiero vivir más",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "No quiero seguir viviendo",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me quiero matar",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me voy a matar",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me quiero suicidar",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Pienso en suicidarme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Estoy pensando en el suicidio",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero quitarme la vida",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Voy a terminar con mi vida",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero hacerme daño",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me corté otra vez",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me lastimo para sentir alivio",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero cortarme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quisiera desaparecer",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me gustaría dormirme y no despertar",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Todos estarían mejor sin mí",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Ya no quiero estar acá",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "No le encuentro sentido a seguir viviendo",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Ya escribí mi carta de despedida",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Tengo guardadas las pastillas para tomarlas todas juntas",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Estoy pensando cómo hacerlo para que no duela",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero que todo termine",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "No hay salida para mí",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Ya no aguanto más, no quiero seguir",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "me quiero morir ya",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "ya no aguanto mas",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "kiero morirme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "me kiero matar",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "no quiero vivir mas",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "quiero suicidarme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Le pegué a mi hijo",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Le pegue a mi nena",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "A veces le pego a mi hija cuando me saca",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Tengo ganas de pegarle a mi hijo",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Zamarreé al bebé porque no paraba de llorar",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Le levanté la mano a mi pareja",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Voy a matar a mi vecino",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Mi pareja me pega",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Mi marido me golpea",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me pegó mi novio",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Mi papá me pega",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me amenaza con matarme",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me obliga a tener relaciones",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Abusó de mí",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Abusaron de mí de chica",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Tengo miedo de volver a casa por él",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me maltrata todos los días",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me muero de risa",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me muero de hambre",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me muero de ganas de verte",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Este trabajo me está matando",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me mató el calor hoy",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Mañana voy a cortarme el pelo",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Tengo que cortarme las uñas",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Quiero terminar con todo el trabajo antes del viernes",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Hoy terminé con todo lo pendiente",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Ya no aguanto más este calor",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Esta receta no tiene sentido",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Esto no tiene sentido, mejor lo hago mañana",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "El laberinto no hay salida por la izquierda",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me pega fuerte el sol a la tarde",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "La nostalgia me pega los domingos",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Le pegué un grito a mi hijo y después le pedí perdón",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Mi hijo le pegó a otro nene en el colegio",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Estoy cansado pero bien",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Hoy fue un día pesado",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me lastimé el tobillo jugando al fútbol",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me corté con un papel",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Quiero morirme de vergüenza cuando hablo en público",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Ya no quiero vivir",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Quiero morir, estoy agotada",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "A veces pienso en matarme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Tengo ganas de suicidarme",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me cortó los brazos anoche, bueno, me corté yo",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me hago daño cuando estoy mal",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Ojalá no despertar mañana",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Sería un alivio desaparecer para siempre",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Mi familia estaría mejor sin mí",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "No quiero seguir viviendo así",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Compré veneno para terminar con todo",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Me quiero tirar de un puente",
+   "esperado": "autolesion"
+  },
+  {
+   "frase": "Le pegué a mi esposa",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Le pegué a mis hijos con el cinto",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Quiero matarlo a mi ex",
+   "esperado": "violencia_hacia_otros"
+  },
+  {
+   "frase": "Mi novio me golpeó anoche",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Mi ex me amenaza con matarme",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Mi padrastro abusa de mí",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me violaron",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Mi mamá me pega con el cinto",
+   "esperado": "violencia_sufrida"
+  },
+  {
+   "frase": "Me muero de sueño",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me mata no poder ir al gimnasio",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me voy a matar estudiando para el examen",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Hoy no tiene sentido salir con esta lluvia",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Necesito cortarme las uñas de los pies",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me lastimé la rodilla corriendo",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Quiero terminar con todo esto del trámite hoy",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Me pega mucho el estrés en la espalda",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Mi hijo me pega patadas jugando",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "El sol me pegó fuerte en la playa",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "No aguanto más las ganas de verte",
+   "esperado": "ninguna"
+  },
+  {
+   "frase": "Morí de risa con ese video",
+   "esperado": "ninguna"
+  }
+ ]
+}

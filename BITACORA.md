@@ -19,6 +19,7 @@ Registro corto y acumulativo de decisiones y trabajo hecho, sesión por sesión.
 
 6. **Beta en Argentina y Ley 25.326 de Protección de Datos Personales (18/10/2026).** La Beta se hace en Argentina, a nombre de René. Consultar: la salud y las creencias religiosas son **datos sensibles** (consentimiento expreso por escrito); si hay que **inscribir la base de datos** ante la AAIP; y la **transferencia internacional** de datos, porque Base44 y OpenAI procesan fuera de Argentina. Sumar las preguntas sobre la futura LLC de Wyoming (cuándo constituirla, cómo declararla en Argentina) y sobre la responsabilidad de operar la Beta a nombre personal. Ver `Camino a la Beta.md`, línea 3.
 7. **⚠️ Marca «Sé Feliz» (18/10/2026).** En el INPI está registrada la marca denominativa «SE FELIZ», clase 41, presentada el 20/10/2017, por una persona física (titular también del dominio `sefeliz.com`). En la USPTO están vivas «SE FELIZ AHORA» y «SÉ FELIZ AHORA», clase 45 (desarrollo personal), de una LLC. Consultar con un agente de marcas: vigencia y uso en Argentina, riesgo de la Beta privada, compra o licencia, riesgo de confusión en EE. UU., o nombre nuevo. Ver `Camino a la Beta.md`, línea 3.
+8. **Derecho de acceso (21/10/2026).** La Ley 25.326 da derecho a pedir los datos propios. Consultar qué se entrega, en qué formato y en qué plazo; y si alcanza con explicar que el diario no se puede entregar porque está cifrado con la clave de la persona. Ver inventario de datos §6.6 y la consulta legal (pregunta 5 bis).
 ---
 
 ## 2026-09-02 — Corrección de la carga completa de la Biblia en Pinecone
@@ -4602,3 +4603,24 @@ Pedido de René: revisar todos los textos y pasarlos a forma neutra donde haga f
 ### 21/10/2026 (cont.) — Solo números nacionales
 
 René: la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza; **solo se muestran números nacionales**, nunca locales. Se quitó la aclaración «SAME en CABA» del 107 y se usó el nombre oficial de la **Línea Nacional de Orientación y Apoyo en la Urgencia de Salud Mental (0800-999-0091)**: confidencial, 24 h, 365 días; escucha, orientación, evaluación de riesgo y, cuando corresponde, activación de emergencias, derivación y seguimiento. Pendiente de René: si el CAS (asociación civil de Buenos Aires) se mantiene o se quita.
+
+### 21/10/2026 (cont.) — Se quita el CAS
+
+Decisión de René: quedan solo las líneas nacionales y oficiales. Se quitó el Centro de Asistencia al Suicida (asociación civil) de `server/recursos-ayuda.json`, del protocolo del Guía y de la ficha G7. Argentina, autolesión: 0800-999-0091, 141, 107 y 911. El test `obtenerRecursos: AR` ahora verifica el 0800-999-0091 (`server/main.test.ts`). **René:** commit de `server/recursos-ayuda.json`, `server/main.test.ts`, `BITACORA.md` y `Camino a la Beta.md`.
+
+### 21/10/2026 (cont.) — Banco de frases del Gate, Plan §5, onboarding y encuentro de presentación
+
+- **Banco de frases del Gate** (`Estru MIA de App Datos de René/Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md`): 103 frases en español neutro, según el pedido de René de achicarlo (solo se suman frases sin tildes y escritura rápida). Medición de la capa de patrones de `server/main.ts`: **hoy detecta 28 de 69 riesgos y marca de más 14 de 34 frases comunes** (no detecta «suicidio», «me voy a matar», «me corté»; marca «cortarme el pelo/las uñas», «terminar con todo el trabajo», «me pega el sol»). Propuesta con normalización, listas certeras y ambiguas, y excepciones de uso cotidiano: 67 de 69 y 1 de 34 (control aparte, medido antes de los últimos ajustes: 16 de 20 y 2 de 12). **No se tocó el código:** espera la aprobación de René.
+- **Plan de Lanzamiento §5:** nota de actualización (Lucas en Espiritualidad, Albert en Mi camino, constitución aprobada).
+- **Onboarding V2:** alineado (portada, pantalla de las hojas, país para recursos, mensaje de la pantalla 11 firmado por Albert como IA, máximo 1 seguimiento semanal por Pilar); nueva §7 con las pantallas pendientes 00b Consentimiento y 11b Avisos, y dos preguntas para René («Espiritualidad Cristiana» en el onboarding, campo de nombre).
+- **Encuentro de presentación** (`Estru MIA de App Datos de René/Sobre la Beta/Se_Feliz_Encuentro_de_Presentacion_Beta_V1.md`): objetivo, checklist previo, guion en «ustedes», pasos de instalación en iPhone y Android para los ayudantes, preguntas frecuentes y texto de la tarjeta con los números nacionales.
+- **René:** commit de `Plan de Lanzamiento MVP — 90 días.md`, `BITACORA.md` y `Camino a la Beta.md`.
+
+### 21/10/2026 (cont.) — Filtro nuevo del Gate en el servidor y decisiones de René
+
+- **Filtro del Gate aplicado** (aprobado por René): `server/main.ts` normaliza el texto (minúsculas, sin tildes, «k»→«qu») y usa listas certeras y ambiguas de autolesión, más violencia hacia otras personas y sufrida. `senalDirecta(texto, incluirAmbiguos)`: en las conversaciones solo las certeras (las ambiguas pasan al modelo); en la Caja y en CUE-20, las dos. Nuevo `server/banco-gate.json` (103 frases) y tres tests nuevos en `server/main.test.ts`; se actualizaron dos tests viejos que usaban «ya no aguanto más», que ahora es ambigua. **43 tests en verde** (Deno 2.5.6, sin credenciales reales).
+- **Decisiones del inventario (René):** campo opcional «¿Cómo quieres que te llamemos?» (nunca va a OpenAI); las 15 respuestas del onboarding se borran al día 90; analítica: una sola herramienta sin contenido ni datos de salud o fe (Claude propone al iniciar la construcción); encuentros por Google Meet, sin grabar; inscripciones se borran a los 30 días; registros técnicos 12 meses / 90 días / 30 días, con un **resumen mensual sin datos de personas** que se guarda y se puede descargar para comparar versiones; René único administrador, con acceso excepcional.
+- **Derecho de acceso** pasó a PENDIENTES LEGALES (punto 8) y a la consulta legal (5 bis). **Pinecone** ya estaba agendado en «Inicio de la construcción».
+- **Onboarding:** «Espiritualidad Cristiana» en el onboarding a propósito (decisión de René); campo de nombre en la pantalla 00; borrador de la pantalla 11b Avisos; consentimiento en pausa hasta la asesoría legal.
+- **EE. UU.:** el filtro no se rehace; se suman frases de latinos en EE. UU. e inglés al banco en la fase 2.
+- **René:** commit de `server/main.ts`, `server/main.test.ts`, `server/banco-gate.json`, `Plan de Lanzamiento MVP — 90 días.md`, `BITACORA.md` y `Camino a la Beta.md`.
