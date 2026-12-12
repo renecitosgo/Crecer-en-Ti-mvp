@@ -4890,7 +4890,7 @@ Archivos en `Voces/Tomas continuas/`: `Toma continua A` (78,5 s, la más pareja 
 
 ## 12/12/2026 — Repositorio y carpeta: `crecer-en-ti-mvp`
 
-- **René** cambió el nombre del repositorio en GitHub (`renecitosgo/se-feliz-nt-mvp` → `renecitosgo/crecer-en-ti-mvp`) y el de la carpeta en su computadora (`C:\Users\virtu\crecer-en-ti-mvp`).
-- GitHub redirige el nombre viejo, pero conviene apuntar el remoto al nuevo: `git remote set-url origin https://github.com/renecitosgo/crecer-en-ti-mvp.git`.
+- **René** cambió el nombre del repositorio en GitHub (`renecitosgo/se-feliz-nt-mvp` → `renecitosgo/Crecer-en-Ti-mvp`) y el de la carpeta en su computadora (`C:\Users\virtu\crecer-en-ti-mvp`).
+- GitHub redirige el nombre viejo, pero conviene apuntar el remoto al nuevo: `git remote set-url origin https://github.com/renecitosgo/Crecer-en-Ti-mvp.git`.
 - Las menciones de `se-feliz-nt-mvp` en las entradas anteriores de esta bitácora quedan como están (son historia).
 - Siguen pendientes, para otro momento: los nombres de los archivos `Se_Feliz_*.md`, `… - Sé Feliz.xlsx` y la carpeta «Sé Feliz - AppCristiana…» dentro de la Carpeta de René.
