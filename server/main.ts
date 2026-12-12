@@ -404,11 +404,11 @@ const AVISOS_NORMAS: Record<Exclude<MotivoNorma, "ninguno">, (campo: CampoParame
   fuera_de_campo: (c) => `Esto no parece ${c.espera}. Revisa lo que escribiste y vuelve a intentarlo.`,
   datos_terceros: () =>
     "Para cuidar la privacidad de los demás, te pedimos no escribir nombres completos, direcciones ni teléfonos de otras personas.",
-  dano: (c) => `Este texto no cumple las normas de uso de Sé Feliz, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
-  odio_acoso: (c) => `Este texto no cumple las normas de uso de Sé Feliz, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
-  sexual_ilegal: (c) => `Este texto no cumple las normas de uso de Sé Feliz, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
+  dano: (c) => `Este texto no cumple las normas de uso de Crecer en Ti, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
+  odio_acoso: (c) => `Este texto no cumple las normas de uso de Crecer en Ti, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
+  sexual_ilegal: (c) => `Este texto no cumple las normas de uso de Crecer en Ti, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
   spam: (c) => `No pudimos guardar este texto. Aquí puedes escribir ${c.espera}.`,
-  irrespetuoso: (c) => `Este texto no cumple las normas de uso de Sé Feliz, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
+  irrespetuoso: (c) => `Este texto no cumple las normas de uso de Crecer en Ti, así que no lo guardamos. Aquí puedes escribir ${c.espera}.`,
 };
 
 // Decisión pura (sin red), separada para poder testearla rama por rama.

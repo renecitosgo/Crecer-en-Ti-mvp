@@ -1,6 +1,6 @@
-# Camino a la Beta — Sé Feliz
+# Camino a la Beta — Crecer en Ti
 
-**Creado:** 18/10/2026 · **Actualizado:** 20/10/2026 · **Estado:** EN CURSO
+**Creado:** 18/10/2026 · **Actualizado:** 11/12/2026 · **Estado:** EN CURSO
 
 Hoja de trabajo para llegar a la Beta: qué falta, en qué orden y quién lo hace. **A partir de ahora el trabajo se organiza en función de este documento.**
 
@@ -71,10 +71,10 @@ Se responden cuando se pueda; cada una desbloquea tareas.
 
 - [x] **Formato y país de la Beta** (18/10/2026): app web, en Argentina, a nombre de René, con su comunidad e iglesia. Ver «Estrategia».
 - [x] **Tamaño del grupo Beta Argentina** (18/10/2026): 20 a 50 personas adultas, con variedad de edades y de uso del teléfono.
-- [ ] **⚠️ El nombre de la marca** (hallazgo del 18/10/2026, ver línea 3): «SE FELIZ» está registrada en el INPI (Argentina) por otra persona, y «SÉ FELIZ AHORA» en la USPTO (EE. UU.) por una empresa. Decidir, con la opinión de un agente de marcas, si se sigue con «Sé Feliz» (negociando, o con otra estrategia) o si se busca otro nombre. **Hasta entonces: no invertir más en el nombre** (dominios, LLC con ese nombre, material impreso).
+- [x] **El nombre de la marca: resuelto el 11/12/2026, «Crecer en Ti»** (ver línea 3). Historia: (hallazgo del 18/10/2026) «SE FELIZ» está registrada en el INPI (Argentina) por otra persona, y «SÉ FELIZ AHORA» en la USPTO (EE. UU.) por una empresa. Decidir, con la opinión de un agente de marcas, si se sigue con «Sé Feliz» (negociando, o con otra estrategia) o si se busca otro nombre. **Hasta entonces: no invertir más en el nombre** (dominios, LLC con ese nombre, material impreso).
 - [x] **Pantalla de las hojas** (René, 21/10/2026): **versión clara en la Beta**; la oscura se evalúa para la versión paga.
 - [x] **Portada de la app** (18/10/2026): azul cian de la imagen de referencia; **aparece una sola vez, al terminar el onboarding**. Las aperturas siguientes entran directo a la pantalla de las hojas.
-- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2. **Depende del nombre definitivo** (René, 21/10/2026).
+- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2. **Depende del nombre definitivo** (René, 21/10/2026). **El nombre ya está: «Crecer en Ti» (11/12/2026)**; falta adaptar el logotipo.
 - [x] **Notificaciones en la Beta** (18/10/2026): sí, con un servicio aparte (Progressier, OneSignal o Firebase) y la app en dominio propio. Solo avisos con fecha (se abrió la conversación con Albert, se abrió el cierre del mes) **y un recordatorio por semana** (4 por mes). En iPhone llegan solo si la app está agregada a la pantalla de inicio: se enseña en el encuentro de presentación.
 - [x] **Regla del recordatorio semanal** (18/10/2026): solo a quien **no abrió la app en los últimos 7 días**; como máximo uno por semana.
 - [x] **Redacción del recordatorio** (aprobado 20/10/2026, con la regla de unificación): varios mensajes cálidos que roten, sin culpa (ej.: «Sé Feliz sigue aquí cuando quieras volver») (Claude redacta, René aprueba). Unificarlo con el aviso de Mi camino §10.2 («te estamos esperando para retomar lo que decidiste»), para que la persona no reciba dos mensajes por lo mismo. **Borrador listo (20/10/2026):** `Sobre Propósito/Se_Feliz_Textos_Cortos_V1.md` §1, con una propuesta de regla: un solo aviso de inactividad por semana y, después del día 29, uno por mes durante 3 meses.
@@ -135,7 +135,8 @@ Es lo que más tarda y no depende de nosotros.
     - EE. UU.: riesgo de confusión de «Sé Feliz» con «Sé Feliz Ahora» en las clases 9, 41, 42, 44 y 45; búsqueda completa.
     - Si conviene un nombre nuevo, que sea registrable en los dos países.
   - **Mientras tanto:** «Sé Feliz» sigue como nombre de trabajo interno; no registrar dominios ni constituir la LLC con ese nombre hasta tener la opinión.
-- [ ] **Búsqueda de nombre nuevo** (René decidió el 19/10/2026 evaluar un cambio de nombre antes de seguir invirtiendo en identidad). Orden: nombres distintivos → antecedentes en Argentina → dominios → finalistas en EE. UU. → elección. La identidad visual (tallo dorado, tres hojas, paleta, tipografía) se conserva.
+- [x] **Nombre definitivo: «Crecer en Ti»** (René, 11/12/2026). Frase que lo acompaña: **«Autocuidado, desarrollo personal, propósito, cuerpo, mente y alma»**. Falta: registrar `crecerenti.com` (y `creerenti.com` si está libre), reservar @crecerenti en redes, INPI de similares y búsqueda completa en EE. UU. con el abogado de la LLC (consulta, pregunta 27). Se descartó «CreSERenTi» (suena igual, parece falta de ortografía y el juego con «ser» ya lo usan Creeser y CreSer Consciente); el «ser en Ti» queda para campañas.
+- [x] **Búsqueda de nombre nuevo** (René decidió el 19/10/2026 evaluar un cambio de nombre antes de seguir invirtiendo en identidad). Orden: nombres distintivos → antecedentes en Argentina → dominios → finalistas en EE. UU. → elección. La identidad visual (tallo dorado, tres hojas, paleta, tipografía) se conserva.
   - **Candidata principal: «Crecer en ti».** Doble lectura: crecer en uno mismo / crecer en Dios («en Ti»). 12 caracteres, sin género, voz de invitación.
     - INPI: búsqueda de René por la denominación exacta, **sin registros** (19/10/2026).
     - Dominio `crecerenti.com`: **libre** (19/10/2026). `creceenti.com` (de la variante «Crece en ti») está registrado por otra persona.
@@ -173,6 +174,11 @@ Es lo que más tarda y no depende de nosotros.
 
 - [ ] **Confirmar la cuenta y el plan de Base44**, y si su límite de pedidos cubre las funciones propias (René + Claude).
   - **Dato (21/10/2026, a confirmar en base44.com/pricing):** las funciones del servidor, el dominio propio (necesario para los avisos) y la conexión con GitHub empiezan en el plan **Builder** (unos US$40 por mes en pago anual, o ~US$50 mes a mes). Se puede crear la cuenta en el plan gratuito y pasar a Builder cuando se porte el servidor.
+- [ ] **Claves de API: cambiarlas y borrar la copia temporal**, antes de pasar a la versión paga (René). Hoy están en el `.env` de la raíz del proyecto y, de forma temporal, en un email que René se mandó a sí mismo (10/12/2026).
+  - Crear claves nuevas en Pinecone, OpenAI y Anthropic; ponerlas en el `.env` (y en los secretos de Base44 cuando se porte el servidor) y borrar las viejas en cada consola. Así la copia del email deja de servir.
+  - Guardar las nuevas en un gestor de contraseñas, con verificación en dos pasos y la contraseña maestra y el código de recuperación anotados en papel.
+  - Borrar el email de Recibidos y de Enviados, y vaciar la Papelera.
+  - Nunca escribir las claves en la bitácora, en documentos del proyecto ni en GitHub. Pinecone muestra la clave completa una sola vez, al crearla; si se pierde, se crea otra y el índice de la Biblia no se pierde.
 - [ ] **Portar `server/main.ts`** a una Backend Function, con la verificación de usuario `base44.auth.me()` (Claude).
 - [ ] **Fijar la versión del SDK de OpenAI** y resolver los 2 errores de tipos que ya existen (Claude).
 - [ ] **Aplicar la identidad visual** (tokens y prompt de tema para Base44) (Claude).
@@ -247,6 +253,7 @@ No se trabaja ahora; se anota para no perderlo.
 
 | Fecha | Qué se completó |
 |---|---|
+| 11/12/2026 | **Nombre definitivo: «Crecer en Ti»**, con la frase «Autocuidado, desarrollo personal, propósito, cuerpo, mente y alma». |
 | 21/10/2026 | Consulta al abogado para constituir la LLC ya (Beta a su nombre, paga en EE. UU. desde el día 90). |
 | 21/10/2026 | Nombre: René se inclina por «Crecer en Ti»; INPI exacto sin registros, `crecerenti.com` libre; primer filtro de traducciones y parecidos sin conflictos directos. |
 | 21/10/2026 | Nombre: análisis de «Crecer en ti»; nueva familia «Crezco + …» («Crezco en todo», «Crezco contigo»); «CREZCO» registrada en el INPI solo en clases 29 y 30. |

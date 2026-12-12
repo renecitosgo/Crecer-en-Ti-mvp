@@ -1,4 +1,4 @@
-# Sé Feliz — MVP del agente del Nuevo Testamento
+# Crecer en Ti — MVP del agente del Nuevo Testamento
 
 Proyecto listo para correr. Dos partes:
 
@@ -58,7 +58,7 @@ que ajustar los nombres de columna del paso 2.
 
 ```bash
 cd ../server
-deno run --allow-net --allow-env --env-file=../.env main.ts
+deno run --allow-net --allow-env --allow-read --env-file=../.env main.ts
 ```
 
 Debería levantar en `http://localhost:8000`.

@@ -1,6 +1,6 @@
-# Plan de Lanzamiento del MVP — Sé Feliz (90 días)
+# Plan de Lanzamiento del MVP — Crecer en Ti (90 días)
 
-Este documento es la hoja de ruta ejecutable para llegar a un MVP validable con usuarios reales. Se apoya en tres documentos que ya existen y no repite su contenido: `Arquitectura de app Sé Feliz.md` (qué existe y cómo funciona hoy), la skill `se-feliz-codigo-seguro` (checklist de cómo construir con seguridad), y `BITACORA.md` (el historial). Este documento responde una pregunta distinta a los tres: **¿qué falta hacer, en qué orden, y cómo sabemos si funcionó?**
+Este documento es la hoja de ruta ejecutable para llegar a un MVP validable con usuarios reales. Se apoya en tres documentos que ya existen y no repite su contenido: `Arquitectura de app Crecer en Ti.md` (qué existe y cómo funciona hoy), la skill `se-feliz-codigo-seguro` (checklist de cómo construir con seguridad), y `BITACORA.md` (el historial). Este documento responde una pregunta distinta a los tres: **¿qué falta hacer, en qué orden, y cómo sabemos si funcionó?**
 
 Nace de una hoja de análisis que armaste con ChatGPT — el enfoque general es bueno y se mantiene casi intacto (la lógica de "no construir para escala prematura" es exactamente la misma que ya veníamos aplicando). Lo que cambié: ajusté el motor de IA a lo que realmente está construido (OpenAI, no Anthropic — ya lo decidimos), separé el Gate de Contención como su propio componente de máxima prioridad en vez de diluirlo dentro del checklist genérico del LLM, integré lo que ya confirmamos sobre Base44 (RLS, rate limiting, autenticación), y agregué una sección que el documento original no tenía: qué hacemos nosotros y qué delegamos, en criterio general y aplicado a este proyecto.
 

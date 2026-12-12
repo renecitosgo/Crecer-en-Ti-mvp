@@ -4644,3 +4644,253 @@ Exploradas y descartadas: «Crezco en calma / en paz / en armonía», «En seren
 ### 21/10/2026 (cont.) — Evaluación: LLC desde la Beta
 
 René evalúa constituir la LLC de Wyoming ya, hacer la Beta a su nombre y pasar a la versión paga en EE. UU. desde el día 90, para no duplicar traspasos (cuentas, dominio, marca). Estimación de Claude, con fuentes públicas y rangos de mercado: LLC ≈ US$350–1.000 el primer año y US$300–800 por año (Wyoming US$100 de alta y US$60 de informe anual mínimo, agente registrado, Formulario 5472 con multa de US$25.000 si se omite; BOI ya no se presenta desde agosto de 2026); marcas ≈ US$1.500–4.000 (USPTO US$350 por clase) más el INPI (≈ $36.000 por clase). Los impuestos en Argentina los resuelve el contador de René. Consulta completa (43 preguntas, calendario de obligaciones y tabla de presupuesto) en `Carpeta de René/.../legales/Consulta al abogado - LLC.md`.
+
+## 2026-12-07 — Reglas de habla del personaje de contenido y revisión del primer audio
+
+- **Reglas de habla** (nuevo, BORRADOR): `Carpeta de René/.../MI_AVATAR/Se_Feliz_Reglas_de_Habla_del_Personaje_V1.md`. Lleva a la voz del personaje líder lo ya decidido: «tú» en español neutro latinoamericano (14/10), sin género (20 y 21/10), la instrucción de la reflexión bíblica de `server/main.ts`, la Constitución (§2.4, §2.6, §5.4) y el Manual de identidad v2. Suma vocabulario neutro, pronunciación, ritmo, los 8 registros de la carpeta de la voz, sonido (−16 LUFS, sin silencio digital), recursos de ayuda (988 con el 2 para español; 0800-999-0091), un bloque para pegar en el LLM que escribe guiones y una lista de control.
+- **Primer audio** (`Use-Audio-1-as-the-master-reference-for.mp3`, 76 s): el guion está en **voseo** mezclado con «tú» («tenés», «sentís», «querés», «podés», «recordá», «para vos», «acá») y marca género («no tenés que hacerlo solo»). Guion corregido en el Anexo A. Ritmo y melodía variados (144 palabras por minuto, 4,7 sílabas por segundo con pausas). Sonido: 26 % del tiempo en silencio digital, −27 LUFS, 24 kHz a 64 kbps. La medición de identidad de voz lo da como **otra voz** respecto de las 16 grabaciones de referencia (similitud 0,29 a 0,37 contra 0,82 a 0,95 entre ellas): confirmar al oído.
+- **Pendientes de René:** aprobar el documento; **nombre del personaje** («Albert Martin» choca con Albert, el asistente de Mi camino; Constitución §5.4); si el personaje puede contar un pasado propio (§1.3).
+
+### 07/12/2026 (cont.) — Receta para generar la voz en Higgsfield
+
+René aclaró que los 16 audios son su propia habla (velocidad, cadencia, intención e inflexiones) y que la voz del .mp3 se diseñó con un prompt; la diferencia de voz es esperable. Se sumó la §14 a `Se_Feliz_Reglas_de_Habla_del_Personaje_V1.md`: diseñar la voz en Seed Audio 1.0 con una descripción de 496 caracteres (acento latinoamericano neutro, no rioplatense), probar con y sin referencia de René cambiando una sola cosa, guardar la toma elegida como voz propia, usarla siempre con los mismos ajustes, exportar WAV de 48 kHz y terminar el sonido según la §9.
+
+## 2026-12-10 — Claves de API: dónde están y pendiente de cambiarlas
+
+- Las claves de Pinecone, OpenAI y Anthropic están en el `.env` de la raíz del proyecto. Revisado: formato correcto, ninguna escrita en el código, en los documentos ni en GitHub, y `.env` sigue en `.gitignore`. Pinecone muestra la clave completa una sola vez, al crearla; si se pierde, se crea otra en la consola y el índice no se pierde.
+- Respaldo temporal: René se mandó las claves por email. Antes de pasar a la versión paga: claves nuevas en las tres consolas, guardarlas en un gestor de contraseñas y borrar el email (Recibidos, Enviados y Papelera). Agendado en `Camino a la Beta.md`, línea 4.
+
+### 10/12/2026 — Voz del personaje: la cadencia de René va en palabras, no en audio
+
+En la prueba con un audio de René como referencia en Higgsfield (Seed Audio 1.0, **Upload media**), la toma copió su voz entera: timbre, personalidad y melodía. Se midió la cadencia de sus audios de reflexión y empatía (3a, 6a y 6b): unas 145 palabras por minuto, una pausa cada 3 a 4 segundos y de 7 a 9 palabras entre pausas. El primer audio cortaba cada 2,4 segundos. La cadencia ahora se pasa en la descripción de la voz y en la puntuación del guion, sin audio de referencia. Detalle en `Se_Feliz_Reglas_de_Habla_del_Personaje_V1.md` §14.3 y Anexo A (versión con la cadencia de René).
+
+### 10/12/2026 (cont.) — Toma «sin ref» humanizada
+
+René eligió la toma «sin ref» (Seed Audio 1.0, primera descripción, sin audio de referencia; la aprueba en un 80 %) y descartó las tomas con la descripción de su cadencia por sonar artificiales. Se hizo `MI_AVATAR/Voz de Albert Martin…/sin ref - humanizada V1.wav`, solo con posproducción y sin tocar la voz:
+- 31 pausas acortadas, más cortas dentro de la oración: duración de 91 a 82 s y pausa media de 0,76 a 0,5 s, como René;
+- un poco más de cuerpo en los graves y menos brillo digital (cambios de 3 dB o menos);
+- un eco de sala muy leve y un fondo de sala constante a −65 dB en lugar de silencio casi absoluto;
+- volumen a −16 LUFS, con pico real de −3,8 dB (antes −10,5 LUFS y −0,2 dB).
+Las 184 palabras quedan iguales (verificado con transcripción). Pendiente: que René la compare con la original y diga qué falta para el 100 %.
+
+### 10/12/2026 (cont.) — Finales de frase variados y voz más grave (V2a y V2b)
+
+René: la V1 gana en humanidad, pero no suena a una voz real; señala la calidez, que los finales de frase bajan siempre a la misma altura y quizá el timbre. Medición: en «sin ref», 11 de 20 caídas terminan en una franja de 1,5 semitonos, casi siempre en lo más bajo (media −7,2). En sus audios, René termina muchas veces a media altura (media −6,1, de −3,8 a −10,1). Además, la toma va a 142 Hz contra unos 124 Hz de René, con menos graves. Se hicieron dos variantes con la misma cadena de la V1, cambiando solo la altura de la voz (Praat, PSOLA; los formantes no se tocan):
+- **V2a, finales variados:** finales de oración llevados a alturas distintas, nunca dos seguidos iguales; hondos al cierre de párrafo y del audio, suspendidos dentro de una enumeración; más una variación lenta y sutil.
+- **V2b, lo mismo y 1,5 semitonos más grave:** queda en 131 Hz.
+Archivos en `MI_AVATAR/Voz de Albert Martin…/`. Pendiente: que René elija y diga qué falta. El camino de fondo para la calidez es generar de nuevo con un modelo que dé más variación (ElevenLabs con estabilidad baja y etiquetas) frase por frase, y armar el audio con las mejores tomas.
+
+### 10/12/2026 (cont.) — Carpeta de la voz con nombre corto
+
+René no podía descargar ni guardar audios en la carpeta de la voz. La causa probable es el límite de Windows de 260 caracteres por ruta: la carpeta sola ya ocupaba 182. René la renombró a `MI_AVATAR/Voces` (antes «Voz de Albert Martin - audios de caracter por tema Alberto Martin»; sus grabaciones quedan en `Voces/voces mias según temática`). En `Voces` está `referencia para clonar - V2b limpia.wav`: la V2b sin eco ni fondo de sala, mono, 7,9 MB, para guardar la voz en Higgsfield (`SF_Lider_ES_Neutro_V1`). Siguiente paso: ElevenLabs con esa voz, Stability en 40 % y Similarity en 75 %, tres tomas por párrafo con etiquetas, y armar el audio con las mejores. La regla de rutas cortas se sumó a la §14 del .md de reglas de habla.
+
+### 10/12/2026 (cont.) — V3: audio armado con tomas de ElevenLabs v3
+
+René generó 15 tomas en ElevenLabs v3 con la voz de `referencia para clonar - V2b limpia.wav` (no recuerda si guardó el clon) y eligió P1-b, P2-c, P3-a, p4-a y p5-c (`Voces/tomas`). Las 15 dicen el texto exacto y ninguna lee etiquetas. La voz coincide con la referencia (similitud 0,62 a 0,72) y no con la de René (0,10 a 0,30). Falta el párrafo «No necesitas resolver toda tu vida hoy…»: su «p5» es el cierre.
+Se armó `Voces/V3 tomas elegidas.wav` y `Voces/V3 tomas elegidas - voz mas grave.wav` (1,5 semitonos abajo, como la V2b):
+- pausas entre oraciones de 0,45 a 0,6 s (ElevenLabs las juntaba a unos 0,2 s, a unas 170 palabras por minuto);
+- el `[pause]` de p4-a acortado de 1,6 a 0,75 s;
+- pausas entre párrafos de 1,0 a 1,25 s, mismo volumen en todos los párrafos, eco de sala leve y fondo de sala;
+- sin ecualización extra, porque el clon ya trae la calidez de la referencia; −16 LUFS; 78,9 s, unas 140 palabras por minuto.
+El párrafo faltante va provisorio (60,5 a 72,6 s), sacado de la referencia y ajustado a la misma altura. Pendiente: generar ese párrafo en ElevenLabs con los mismos ajustes y reemplazarlo; confirmar que la voz `SF_Lider_ES_Neutro_V1` quedó guardada en Higgsfield.
+
+### 10/12/2026 (cont.) — V4: audio completo con el párrafo que faltaba
+
+René generó el párrafo «No necesitas resolver toda tu vida hoy…» con la voz «clonada» de ElevenLabs v3 y eligió p6-c. El primer intento de p6 eran copias exactas de p5 (se detectó por suma de verificación); el segundo está bien: texto exacto y la misma voz que las otras favoritas (similitud 0,90). En Higgsfield quedaron dos voces personalizadas de la misma referencia, «clonada» y «SF_Lider_…» (80 créditos); las tomas se hicieron con «clonada». Las voces clonadas no se pueden descargar: la copia de seguridad es `referencia para clonar - V2b limpia.wav`.
+Se armó `Voces/V4 audio completo.wav` y `Voces/V4 audio completo - voz mas grave.wav` (77,2 s): P1-b, P2-c, P3-a, p4-a, p6-c y p5-c (cierre), con el mismo tratamiento que la V3. Se conservó la respiración natural de p6-c antes de «Y si hoy…». Verificado por transcripción, párrafo por párrafo. El párrafo de p6-c sale un poco más agudo que el resto (151 Hz contra 137 a 144). Pendiente: que René elija la versión y diga si ese párrafo resalta.
+
+### 10/12/2026 (cont.) — V5: «para ti» corregido y audio preparado para el video
+
+René eligió la V4 natural: en la más grave se notan los empalmes. Señaló una imperfección cerca de 1:05, «para… ti». La causa fue el armado: en p6-c, el cierre de la «t» (0,07 s) se tomó por fin de oración y se estiró a 0,22 s. En `Voces/V5 audio completo.wav` (77 s) ese cierre queda en 0,05 s, la sílaba «ti» sube 3 dB y todos los empalmes llevan fundidos; verificado por transcripción. Para el video del líder en Higgsfield (Intone, hasta 30 s de habla por generación) se cortó un recorte por párrafo en `Voces/video` (clips 1 a 6, de 5 a 18 s). En el editor, el sonido es la V5 completa y cada plano va en el segundo en que empieza su recorte. La receta de la voz y la del video quedaron en las §14 y §15 del .md de reglas de habla.
+
+### 10/12/2026 (cont.) — Biblioteca vocal del líder: 4 modos y 8 guiones
+
+René trajo, trabajada con ChatGPT, una «biblioteca vocal» de 8 grabaciones (los mismos 8 registros de la §8) y una lógica de cuatro modos: Pregunta, Ejemplo, Explicación y Motivación. Los ejemplos de los modos venían en voseo («¿Creés que la vida te golpea a vos?») y dos frases pueden sonar a que el dolor de quien escucha no es real («La vida no golpea a nadie…», «Todo depende de…»); en el .md hay alternativas para que René decida. Se sumó la §16 al .md de reglas de habla: los cuatro modos con sus etiquetas de ElevenLabs v3, la relación entre los 8 registros y los modos, y los 8 guiones en «tú», sin género y de menos de 30 s (el 06 cierra con el 988). Los guiones para pegar están en `Voces/Biblioteca vocal - guiones.txt`. Avance de René con ChatGPT: identidad «Albert Martín» entrenada en Higgsfield Soul 2.0 con 52 imágenes y retrato frontal aprobado; falta la imagen sentado frente al micrófono y la animación. Sigue pendiente el nombre: «Albert» choca con el asistente de Mi camino (Constitución §5.4).
+
+### 10/12/2026 (cont.) — El personaje de contenido se llama Santiago López
+
+René decidió el nombre del avatar: **Santiago López**. Deja de llamarse «Albert Martín», para no confundirlo con Albert, el asistente de Mi camino (Constitución §5.4). Aprobó además las dos frases propuestas para los modos Explicación y Motivación (§16.1). Se registró en el .md de reglas de habla (§1.5, §14 y §16) y en la Constitución de los asistentes (§5.4, copia local y del proyecto). Pendiente en Higgsfield: si se puede, renombrar la identidad de Soul 2.0 y la voz «clonada». Próximo paso de René: la imagen de Santiago sentado frente al micrófono, sin tapar la boca, y una prueba en Intone con el clip 6 en 480p.
+
+### 11/12/2026 — Primera prueba de video de Santiago (Lipsync Studio, Kling Avatars 2.0)
+
+René probó el clip 6 (5 s) con la imagen de Santiago sentado frente al micrófono, en Kling Avatars 2.0, calidad Standard, con un prompt largo en inglés. Resultado: 1280×720, 5 s. Lo que se vio:
+- aparecieron subtítulos ilegibles abajo, aunque el prompt pedía «no subtitles»;
+- en los silencios la boca vuelve a la sonrisa con dientes de la imagen, y la medición da la boca más abierta en silencio que al hablar (la sincronía es pobre);
+- la cara ocupa unos 200 px de ancho, poco detalle para los labios;
+- los ojos se entrecierran seguido.
+Recomendaciones: imagen con los labios cerrados y una sonrisa suave, sin dientes; encuadre más cerrado; prompt corto, sin «podcast», sin mencionar texto ni subtítulos; probar Intone e Infinite Talk con el mismo clip. Se hicieron recortes secos, sin eco ni fondo de sala, para mover los labios (`Voces/video/secos`). En la edición el sonido sigue siendo la V5 completa, con los mismos tiempos.
+
+### 11/12/2026 (cont.) — Carpeta de Santiago López ordenada
+
+René renombró `MI_AVATAR` a `Santiago López` y el .md de reglas de habla a `Se_Feliz_Reglas_de_Habla_de_Santiago_López.md`. Además pasó las versiones viejas a `Voces/historial de voces`, renombró la V5 a `V5 audio completo de Santiago López.wav` y sumó `the-definitive-master-image-of-Santiago-López.png` en CARA_MASTER y una prueba de video `p-a.mp4`. Había borrado los recortes secos sin saber de dónde salían; se volvieron a guardar en `Voces/video/para labios`, con un `LEEME.txt` que explica qué son y para qué sirven. Se actualizaron las rutas en el .md de reglas de habla y en la Constitución (§5.4).
+
+### 11/12/2026 (cont.) — Segunda prueba de video (p-d): sin subtítulos, la sincronía sigue floja
+
+René hizo una imagen nueva de Santiago frente al micrófono, con los labios cerrados y una sonrisa sin dientes. Se guardó con dos recortes en `Santiago López/Imagen para video`: 16x9 cerrado, con la cara casi 50 % más grande, y 9x16 vertical. La prueba p-d (Kling Avatars 2.0, vertical 720×1280, «clip 6 seco», prompt corto) salió sin subtítulos y con la cara grande. El audio del video no está corrido respecto del recorte. La boca se adelanta en los comienzos de frase (en «Sin prisa», unos 100 a 130 ms) y se atrasa a mitad de frase (en «dejar», cerca de 300 ms). Al terminar de hablar, la boca no se cierra del todo.
+Atrasando el video 4 cuadros (133 ms), la correlación entre boca y voz sube de 0,10 a 0,24: `Santiago López/Video pruebas/prueba p-d con labios 4 cuadros mas tarde.mp4`. Como el error no es constante, el resto depende del modelo. Siguiente paso: probar Intone e Infinite Talk, Kling en calidad alta, o un proceso en dos pasos: Kling para la actuación y Sync Lipsync 3 (de video a video) para los labios.
+
+### 11/12/2026 (cont.) — Higgsfield conectado a Claude; pruebas de sincronía listas para mañana
+
+René conectó el conector completo de Higgsfield (cuenta Ultra, 1.856 créditos). Desde ahí están Higgsfield Intone, Wan 2.7 y Sync Lipsync 3 (de video a video, se puede aplicar por tramos). Kling Avatars 2.0 e Infinite Talk no aparecen en el conector. La red de la sesión bloquea la subida y la descarga de Higgsfield; René va a permitir `upload.higgsfield.ai`, `d2ol7oe51mr4n9.cloudfront.net` y `d8j0ntlcm91z4.cloudfront.net`. Quedan cotizadas, sin generar, tres pruebas con el clip 6: Intone, 56 créditos; Wan 2.7, 7,5; y Sync Lipsync 3 sobre la prueba p-d, 18,24. Usan la imagen `06bca45b…` y el audio `22467f69…`, elegidos por la hora de subida. René aprobó generarlas mañana. Ya había probado antes Intone, Wan 2.5 Speak y Sync, y según él ninguno funcionó bien; mañana cuenta qué vio.
+
+### 11/12/2026 (cont.) — Comparación de modelos de sincronía labial (clip 6, 5 s)
+
+René habilitó los dominios de Higgsfield y Claude generó tres pruebas desde el conector (81,74 créditos; quedan 1.774,7). Insumos: imagen de Santiago en 9x16 con los labios cerrados (`74be71bf…`) y «clip 6 seco» (`22467f69…`). Coincidencia entre boca y voz, medida cuadro por cuadro (0 = nada, 1 = perfecta):
+
+| Prueba | Tal como sale | Corrigiendo el desfase | Observaciones |
+|---|---|---|---|
+| Kling Avatars 2.0 (p-d, de René) | 0,08 | 0,24 (+4 cuadros) | Labios adelantados al empezar cada frase |
+| Sync Lipsync 3 sobre p-d | 0,33 | 0,43 (+1 cuadro) | Sin recuadro visible, pero la imagen queda más suave, con menos textura en la barba |
+| **Wan 2.7** | 0,24 | **0,52** (+2 cuadros) | Mantiene el audio exacto; buena textura; al principio cierra los ojos y asiente |
+| Intone | 0,27 | — | **Cambia el audio**: repite «sin prisa» y estira la frase de 4,1 a 6,6 s. No sirve para un audio ya armado |
+
+Videos en `Santiago López/Video pruebas`. Recomendación: Wan 2.7, con la corrección de desfase medida plano por plano; Sync Lipsync 3 solo por tramos, donde haga falta. Wan 2.7 en 1080p cuesta 2,5 créditos por segundo (unos 200 para los 77 s); su máximo es 15 s por generación, así que los clips 1 y 2 se cortan en dos.
+
+### 11/12/2026 (cont.) — Revisión visual de René: corrige la recomendación anterior
+
+René vio los cinco videos y su lectura manda sobre la medición automática, que solo mide *cuándo* se mueve la boca, no *qué forma* hace. Veredicto: **la mejor es Kling Avatars (p-d) corrida 4 cuadros**. Problemas que señaló:
+- **Intone**: descartado para audio ya armado, porque cambia el texto (repite «sin prisa»).
+- **Sync Lipsync 3**: sobrearticula y pone forma de «e» en vez de «i» («sen presa»); mueve la boca sin sonido. Por el conector no se puede bajar la *temperature*; en la web sí.
+- **Wan 2.7**: movimiento de boca antes de «Vamos» y antes de «sin prisa» sin que haya voz; descoordina en «pero».
+- Todos articulan por separado «sin prisa, pero», que en el audio va casi pegado (50 ms de pausa).
+
+Se verificó que las pausas del audio para labios son silencio limpio (−56 a −66 dB, sin respiraciones): los movimientos sin voz los inventa el modelo. Próximo paso en discusión: plano más abierto, varias tomas de Kling por plano con corrección de desfase, y planos de corte en los tramos difíciles.
+
+### 11/12/2026 (cont.) — Kling Avatars en plano medio, operado desde el navegador
+
+Kling Avatars 2.0 no está en el conector de Higgsfield (se reportó el faltante); Claude lo opera desde el navegador integrado de la app de escritorio, con la sesión de René en Higgsfield. Imagen nueva: `Imagen para video/Santiago plano medio 9x16.png` (outpaint de la 9x16, 2 créditos; la cara queda idéntica). Dos tomas del clip 6 (15 créditos; quedan 1.757,7): **Pro** (1072×1920, 10 créditos) y **Standard** (720×1280, 5 créditos), ambas a 30 cuadros por segundo. Salieron con casi el mismo movimiento: Pro solo suma resolución. Las dos cierran los ojos en «Vamos» y mueven la boca en la pausa anterior a «sin prisa», a pesar del prompt. Labios adelantados unos 200–270 ms según la medición; se guardaron versiones originales y corridas 4 cuadros en `Video pruebas`. Pendiente: la revisión visual de René.
+
+### 11/12/2026 (cont.) — SyncNet instalado: medición estándar de sincronía labial
+
+René habilitó `www.robots.ox.ac.uk`, `download.pytorch.org` y `download-r2.pytorch.org`. SyncNet (Oxford) quedó instalado en el espacio de trabajo de Claude, con PyTorch para procesador; mide un clip de 5 s en ~1 minuto y no gasta créditos. Script de lote: `/home/claude/scripts/syncnet_lote.sh`. Da el desfase en cuadros a 25 fps, la confianza (mayor = mejor) y la confianza cuadro por cuadro, que permite ubicar los tramos malos.
+
+Confianza tal como sale cada video: Wan 2.7 8,0 · Sync sobre p-d 7,1 · Kling Pro plano medio 6,5 · Intone 6,3 · Kling Standard 5,0. Las versiones corridas (Kling +4 cuadros, Wan +2, Sync +1) bajan a 1,2–3,3.
+
+Conclusiones:
+1. Todos los modelos salen casi en hora (0–1 cuadro). La medición casera anterior exageraba el adelanto, porque la boca se prepara antes del sonido también al hablar de verdad. **No conviene correr el video entero**: lo que René vio al inicio de las frases es un problema local.
+2. SyncNet señala los mismos tramos débiles que vio René: en Kling, «pero sin dejar de avanzar»; en Wan, la pausa y «sin prisa».
+3. Pro supera a Standard (6,5 contra 5,0): conviene pagar Pro.
+4. Punto ciego: premia la boca exagerada (Sync obtiene el puntaje más alto). La naturalidad la sigue juzgando René.
+
+### 11/12/2026 (cont.) — Estudio nuevo de Santiago y toma de Kling Pro
+
+René eligió la estética de estudio de su referencia: listones de madera oscura con luz cálida, planta y ventana con la ciudad de noche. Se generaron 4 imágenes (8 créditos) en `Imagen para video/Estudio`; eligió la **opción 1** (Nano Banana Pro: la cara más fiel, el micrófono al costado y la boca libre). La toma de Kling Avatars Pro con el clip 6 costó 10 créditos (quedan 1.739,7). SyncNet le da 8,7, la mejor de Kling hasta ahora (plano medio 8,5; p-d 7,5). Su tramo más débil sigue siendo «pero sin» (7,5). Cierra los ojos varias veces en la segunda mitad. Videos: `prueba Kling estudio Pro` y su versión corrida 4 cuadros. Pendiente: la revisión visual de René. La favorita hasta ahora es `prueba p-d con labios 4 cuadros mas tarde`.
+Revisión de René: la sincronía de labios está en un «80 %»; quizás sea lo mejor que se logra hoy en español, pero la mejora no se da por cerrada. El estudio le gustó. Pide corregir la conducta del locutor: que no cierre los ojos (un parpadeo sí), que no asienta con la cabeza al empezar cada frase y que tenga pequeños movimientos naturales también cuando no habla, no solo mientras habla.
+
+### 11/12/2026 (cont.) — Ronda de conducta del locutor (clip 6, imagen del estudio)
+
+Tres tomas con el mismo prompt reescrito en positivo (ojos abiertos, cabeza estable, vida en las pausas); 39 créditos. Nuevo medidor `/home/claude/scripts/conducta.py`: cierres de ojos más largos que un parpadeo, cabeceos (ida y vuelta vertical mayor al 4 % de la cara) y «vida en pausas» (movimiento de la cabeza en silencio dividido por el movimiento al hablar). Es aproximado: cejas muy levantadas pueden leerse como ojos cerrados.
+
+| Toma | SyncNet | Cierres largos de ojos | Cabeceos | Vida en pausas |
+|---|---|---|---|---|
+| Kling Pro, prompt anterior | 8,7 | 3 | 2 | 0,13 |
+| Kling Pro, prompt nuevo | 8,6 | 2 | 1 (más fuerte, en «pero») | 0,20 |
+| Infinite Talk (básica, 448×832) | 8,7 | 2 | 2 | 0,06 |
+| Higgsfield Speak 2.0 | pendiente: falta permitir `cdn.higgsfield.ai` para descargarla | | | |
+
+Conclusión: el prompt casi no controla la conducta, porque en estos modelos la mueve el audio (el énfasis en «pero» provoca el cierre de ojos y el cabeceo). Infinite Talk sobreactúa (cejas, boca grande) y sale en baja resolución: descartado. Próximo paso propuesto: separar la conducta de los labios. Primero un video base sin audio (Kling 3.0, 8,75 créditos cada 5 s), donde el prompt sí controla el movimiento; después un pase de labios (Sync, 18,24 créditos). La alternativa es la actuación guía grabada por René.
+
+### 11/12/2026 (cont.) — Separar conducta y labios: video base + pase de labios
+
+René confirmó que Kling con el prompt nuevo sigue cabeceando y moviéndose al compás del audio; Infinite Talk queda descartado (gestos enfáticos con la mano derecha, voz alterada, boca exagerada). Prueba nueva: **video base sin audio** con Kling 3.0 Pro (imagen del estudio, 5 s, 8,75 créditos), donde la conducta la define el prompt, y encima **Sync Lipsync 3** con el clip 6 (18,15 créditos). Resultado:
+- **Conducta: la mejor hasta ahora.** Ojos abiertos (6 parpadeos y un solo cierre corto), sin cabeceos y con más vida en las pausas (0,24).
+- **Labios: flojos.** SyncNet 4,9 (las de Kling Avatars, 8,6–8,7), con desfase de −3 cuadros; falla sobre todo en «Vamos» y «dejar de avanzar», donde gana la sonrisa del video base.
+Videos: `prueba base Kling 3.0 sin audio` y `prueba base Kling 3.0 + labios Sync`. Siguiente prueba propuesta: el mismo video base con **Kling Lipsync** (video a video, 2,5 créditos en la web), porque el motor de labios de Kling es el que mejor le funcionó a René.
+
+### 11/12/2026 (cont.) — Kling Lipsync sobre el video base, y Speak 2.0
+
+- **Video base Kling 3.0 + Kling Lipsync** (2,5 créditos; video a video, desde la web): conserva el audio exacto (recorta 0,1 s de silencio final). SyncNet 6,4, sin desfase (con Sync había dado 4,9). Por tramo: fuerte en «Vamos paso a paso» (7–8) y flojo en «sin prisa, pero sin dejar de avanzar» (4–5), justo donde el video base gira la cabeza y sonríe. La conducta se mantiene buena: 7 parpadeos, un cierre corto, sin cabeceos, vida en pausas 0,28.
+- **Higgsfield Speak 2.0** (descargado tras permitir `cdn.higgsfield.ai`): 576×1024 a 16 cuadros por segundo, sonrisa con dientes exagerada y desfase de −4 cuadros. Descartado.
+
+Receta en formación: video base sin audio con la conducta pedida en el prompt (Kling 3.0, 8,75 créditos cada 5 s) + Kling Lipsync (2,5 créditos cada 5 s), unos 11 créditos cada 5 s. Falta lograr un video base con la boca neutra, sin sonrisa amplia, y mirando a cámara, para que los labios ganen en la segunda mitad.
+
+### 11/12/2026 (cont.) — Labios desde imagen, no desde video; audio guía aplanado
+
+René: la base + Kling Lipsync y Speak 2.0 tienen «los peores labios» (a uno le falta un diente). Su referencia de labios sigue siendo `prueba Kling estudio Pro 4 cuadros mas tarde`, y observó que esos labios se generan desde una imagen, no desde un video. Es correcto: Kling Avatars genera toda la cara desde la foto y el audio, y la boca nace junto con la cara. En cambio, el labial «video a video» (Sync, Kling Lipsync) repinta la boca sobre una cara que ya se mueve, y por eso aparecen dientes faltantes, bocas borrosas o exageradas. **Decisión: los labios salen de imagen + audio (Kling Avatars).** Se suspendió el pase de Kling Lipsync sobre los 2 videos base nuevos (5 créditos no gastados). Los videos base costaron 17,5 créditos; se guardó el mejor, `prueba base Kling 3.0 boca neutra`.
+
+Idea nueva para corregir la conducta sin perder esos labios: el **audio guía**. Kling Avatars cabecea y cierra los ojos siguiendo el énfasis del audio. Se le da el mismo audio con los mismos tiempos y las mismas palabras, pero sin énfasis, y en la edición se vuelve a poner la voz real. Se prepararon dos versiones del clip 6 (transcripción intacta; 95 % de coincidencia voz/silencio con el original): `clip 6 guia plana.wav` (tono fijo de 137 Hz y volumen parejo) y `clip 6 guia volumen parejo.wav` (solo volumen parejo). Ya están subidas a Higgsfield (`1dfd724b…` y `dbd88d46…`). Pendiente: aprobación para 2 tomas de Kling Pro (20 créditos).
+
+### 11/12/2026 (cont.) — Resultado del audio guía
+
+Dos tomas de Kling Avatars Pro (20 créditos; quedan 1.633,8), con la misma imagen y el mismo prompt que la referencia; en la edición se volvió a poner la voz real, con 23 ms de corrección por el retardo del MP3. Videos: `prueba Kling guia plana voz real` y `prueba Kling guia volumen parejo voz real`, cada uno con su versión corrida 4 cuadros.
+
+| Toma | SyncNet | Cabeceo en «pero» | Vida en pausas | Ojos |
+|---|---|---|---|---|
+| Referencia (voz real) | 8,6 | 9,1 % | 0,20 | cerrados en «pero» |
+| Guía plana | 7,6 | 5,8 % | 0,27 | entrecerrados |
+| Guía volumen parejo | 8,2 | 5,5 % | 0,35 | entrecerrados |
+
+Conclusión: aplanar el audio **suaviza** el cabeceo (casi a la mitad), da más vida en las pausas y entrecierra los ojos en lugar de cerrarlos, pero **no elimina el patrón**. Las tres tomas hacen los mismos gestos en los mismos momentos (ladea la cabeza y levanta las cejas al retomar después de la pausa, y alza la cabeza en «pero»). El disparador es el **reinicio del habla después de un silencio**, no el énfasis. Kling repite casi el mismo movimiento con la misma imagen y el mismo prompt. Las mejores dos opciones que quedan: (1) Kling Avatars con guía de volumen parejo y planos de corte en los reinicios; (2) la actuación guía con Kling 3.0 Motion Control, con René moviendo los labios sobre el audio.
+
+### 11/12/2026 (cont.) — Primer borrador completo del video de Santiago (77 s)
+
+René confirmó el camino práctico: Kling Avatars + audio guía de volumen parejo + planos de corte. Se generaron los clips 1 a 5 con Kling Avatars 2.0 Pro desde el navegador (imagen del estudio, opción 1; el mismo prompt en positivo; audio guía de volumen parejo de cada párrafo). Costaron 140 créditos, a 2 créditos por segundo; quedan 1.493,8. El clip 6 es la toma de volumen parejo ya hecha. Posproducción con `/home/claude/scripts/post_clips.py`: voz real con sala, alineada (+23 ms de retardo del MP3), versión corrida 4 cuadros, y borrador sobre el audio V5 completo, congelando el último cuadro en las pausas entre párrafos.
+
+SyncNet por clip: 7,5 · 7,2 · 7,9 · 8,4 · 7,5 · 8,7, todos con desfase de 0–1 cuadro. Revisión cuadro a cuadro: 10 cierres de ojos de 0,5 s o más (el más largo, 1,1 s, en 0:50) y cabeceos suaves al retomar las frases. El párrafo 3 es el más limpio y el 1 el que más cortes necesita.
+
+Entregado en `Santiago López/Video borrador/`: `borrador completo 77s.mp4`, `clip 1–6.mp4` (corridos 4 cuadros), `sin corrimiento/clip 1–6.mp4` y `Planos de corte sugeridos.txt`. Pendiente: la revisión de René, los planos de corte (B-roll) y la prueba de la actuación guía cuando René grabe.
+
+Receta de producción vigente (costo aproximado: 2 créditos por segundo de video, más la edición):
+1. Voz final del párrafo, en seco (para los labios) y con sala (para el video).
+2. Audio guía de volumen parejo hecho a partir del seco (gratis, local) y subido a Higgsfield.
+3. Kling Avatars 2.0 Pro: imagen del estudio, prompt en positivo, audio guía. Un párrafo por toma.
+4. Reponer la voz real, correr 4 cuadros (preferencia de René) y medir con SyncNet y con el medidor de conducta.
+5. Montaje sobre la voz completa y planos de corte en los cierres de ojos y cabeceos marcados.
+
+### 11/12/2026 (cont.) — Voz V6: timbre igualado y respiraciones
+
+René señaló en el borrador: saltos de postura entre clips (cada uno arranca de la misma foto), video congelado en las pausas, cambio de voz entre párrafos y ninguna respiración. Medición de la V5: el párrafo 4 tenía +8 dB de brillo (4–8 kHz) y el párrafo 5 estaba 1,6 semitonos más agudo (150 Hz contra ~136 Hz); el 2 tenía los medios distintos.
+
+**V6** (`/home/claude/scripts/armar_v6.py`): las mismas tomas, cortes y pausas que la V5 (76,97 s; −16 LUFS), con:
+- Timbre igualado: el espectro de cada párrafo se lleva a la mediana de todos (ecualizador de fase lineal, ±6 dB como máximo). La dispersión entre párrafos bajó de 8,4 a 2,5 dB en 4–8 kHz y de 4,6 a 0,5 dB en 1–2 kHz.
+- Tono: el párrafo 5 baja 1 semitono y el 2, 0,3.
+- Respiraciones reales de la voz clonada (ElevenLabs con la etiqueta de inhalación, 6 generaciones, 0,9 créditos): una antes de cada párrafo (−27 dB respecto de la voz) y 9 cortas dentro de los párrafos, en los silencios de 0,5 s o más (−31 dB).
+La transcripción automática entiende los 77 s completos. Archivos: `Voces/V6 audio completo de Santiago López.wav` y `Voces/video/para labios/V6 seco.wav`. Próximo paso: la escucha de René y, si la aprueba, una sola toma continua de 77 s con Kling Avatars Pro (unos 154 créditos), para eliminar las uniones.
+
+### 11/12/2026 (cont.) — V6b: la respiración se ve, no se escucha
+
+René: en la V6 las respiraciones suenan exageradas, como la bocanada de alguien agitado. La toma de aire casi no debería escucharse, pero sí verse, y el personaje necesita tiempo para tomarla. Cambios en `armar_v6.py`: las respiraciones van en una **pista aparte**, y los silencios internos donde va una respiración se alargan a 0,7 s como mínimo (`MINP`).
+- **`Voces/V6b audio completo de Santiago López.wav`** (la que se escucha): timbre igualado, **sin respiraciones audibles** (en las pausas queda solo el ambiente de sala, −64 dBFS) y con más tiempo para respirar. Dura 78,25 s (+1,3 s).
+- **`Voces/video/para labios/V6b guia labios.wav`** (solo para Kling): voz con volumen parejo y las respiraciones a −27 dB, para que el personaje tome aire de forma visible; no se escucha en el video final.
+Próximo paso, si René aprueba la V6b: una sola toma continua de Kling Avatars Pro con la guía (unos 158 créditos) y luego la voz V6b encima.
+
+### 11/12/2026 (cont.) — V6c: arranques de párrafo suavizados
+
+René: al empezar «No siempre tenemos días buenos», «A veces ese paso…» y «No necesitas resolver…» se oye un sutil cambio de timbre que después se pierde. Medición: cada toma arranca 1–3 dB más fuerte que el resto de su párrafo y, en algunos casos, en otro registro (párrafo 2: el arranque 1,5 semitonos más grave; párrafo 4: 1,7 más agudo). Nuevo script `/home/claude/scripts/suavizar_inicios.py`: en los primeros 2,5–3 s de cada párrafo, con un desvanecimiento, baja el exceso de volumen (párrafo 2: 0,9 dB; 4: 2,6; 5: 1,8) y acerca el tono del arranque al del resto (párrafo 2: +1,05; 4: −1,33; 6: −1,5 semitonos). La corrección de color en tramos tan cortos quedó desactivada, porque mide las palabras y no la voz. Duración, palabras y pausas iguales que la V6b; −16 LUFS; los arranques se transcriben bien.
+Archivos: `Voces/V6c audio completo de Santiago López.wav`, `Voces/Comparacion uniones V6b y V6c.mp3`, y en `Voces/video/para labios/` los archivos `V6c guia labios.wav` y `V6c seco.wav`.
+
+### 11/12/2026 (cont.) — Cambio de método: una sola interpretación continua
+
+René: aun con el timbre igualado «se nota que son distintas personalidades pegadas» (los cambios de carácter entre párrafos saltan: «forma de valentía» → «Pero tampoco olvides algo»; «dar un paso hacia adelante» → «A veces ese paso…»). En la V6c también apareció un ruido en 0:20–0:21: la corrección de tono del arranque, aplicada sobre la voz rasposa de fin de frase de «días buenos».
+
+**Principio nuevo (decisión de René):** primero se genera **una toma larga continua** y, si hace falta, se corta en videos más cortos. Nunca al revés: armar uno largo pegando muchos cortos «se nota manoseo en la voz».
+
+Se generaron 4 tomas del texto completo con la voz clonada (ElevenLabs, 3,3 créditos cada una; 13,2 en total). Las 4 se transcriben sin errores y tienen similitud 0,94–0,96 con la V5. Las dos con la etiqueta [calm, warm, steady] salieron apuradas (64–65 s, pausas de 0,25 s); se eligieron las dos sin etiqueta. Nuevo script `/home/claude/scripts/pausar_continua.py`: detecta cada oración y cada párrafo por transcripción y aplica la cadencia de René (pausa entre oraciones 0,62 s; entre párrafos 1,1–1,25 s, y 1,4 s y 1,35 s en los cambios bruscos «Pero tampoco olvides algo» y «A veces ese paso»). Arma la mezcla con sala, sin respiraciones audibles, y la guía de labios con respiraciones.
+Archivos en `Voces/Tomas continuas/`: `Toma continua A` (78,5 s, la más pareja de tono) y `Toma continua B` (79,5 s), cada una con su versión seca y su guía de labios.
+
+### 11/12/2026 — Video de Santiago: toma continua aprobada para publicar y receta
+- **Resultado:** una sola toma de Kling Avatars 2.0 Pro de 79 s (159 créditos) con la voz de la Toma B (ElevenLabs v3, voz «clonada», sin etiquetas) y su audio guía. René lo aprobó para publicar: `Santiago López\Video\Santiago toma continua 79s - queda este.mp4` (corrida 4 cuadros). También quedó la versión sincronizada exacta.
+- **Medición:** labios con SyncNet, desfase 1 cuadro y confianza 6,9 en los 79 s. Ojos revisados cada 0,1 s: cuatro cierres de 0,5 s o más, tapados con tres planos de corte (`Video\Planos de corte sugeridos - toma continua.txt`). Cinco cabeceos suaves.
+- **Receta para René:** doc «Receta: video de Santiago en una sola toma» (claude.ai/artifact/C93MVe5ZDctb3nVwni2T3z), con los pasos en Higgsfield, el prompt de Kling, costos (unos 170 créditos y una hora por video de 80 s) y qué pedirle a Claude.
+- **Archivos nuevos:** `Voces\Respiraciones\` (4 respiraciones para el audio guía) y `Voces\Tomas continuas\Toma continua B guia labios.mp3` (el archivo exacto que recibió Kling).
+- **Pendiente:** actualizar la §14 de las reglas de habla (el modelo que funcionó es ElevenLabs v3, no Seed Audio, y los puntos suspensivos no fallaron); planos de corte y cortes cortos cuando René los pida.
+
+### 11/12/2026 — Nombre definitivo: «Crecer en Ti»
+
+**Decisión de René:** el proyecto y la app pasan a llamarse oficialmente **«Crecer en Ti»**, con la frase **«Autocuidado, desarrollo personal, propósito, cuerpo, mente y alma»**. Lecturas: «que algo crezca en ti» y «crecer en Ti» (Dios), con respaldo bíblico (2 Pe 3:18, Ef 4:15, Col 2:6-7, Jn 15, Hch 17:28). Riesgos conocidos: confusión con «creer en ti» y lectura de embarazo; se manejan con un segundo dominio, la frase que acompaña y la prueba con 10 personas. Se descartó «CreSERenTi».
+
+**Pendiente:** registrar `crecerenti.com` (y `creerenti.com`), reservar @crecerenti en redes, INPI de similares, búsqueda en EE. UU. con el abogado de la LLC, adaptar el logotipo y la identidad, y cambiar «Sé Feliz» por el nombre nuevo en los documentos y en la app (donde los textos ya usan `{app}`, alcanza con completar la variable). La carpeta del repositorio y el repositorio de GitHub (`se-feliz-nt-mvp`) conservan su nombre por ahora; renombrarlos rompe rutas y conviene hacerlo en un momento aparte. Detalle en `Camino a la Beta.md`, línea 3.
+
+### 11/12/2026 (cont.) — Logotipo y cambio del nombre en los documentos
+
+- **Logotipo «Crecer en Ti»:** mismo símbolo (tallo dorado y tres hojas), misma tipografía que el anterior (Lora SemiBold, 66 px en la horizontal; se comprobó que el logo viejo usaba exactamente esa fuente). Versión vertical en dos líneas («Crecer» / «en Ti»). 11 SVG en `Carpeta de René/.../marca/Identidad visual v3 Crecer en Ti (11-12)/logotipo/` (horizontal, sobre oscuro, tinta, blanco, vertical, símbolo, ícono de la app), más una vista previa y el manual v3 (`Manual-Identidad-Visual-Crecer-en-Ti-v3.md`). La carpeta v2 queda como estaba.
+- **Nombre en los documentos:** «Sé Feliz» → «Crecer en Ti» en 23 archivos vivos (especificaciones, onboarding, Interfaz, Mi camino, protocolo del Guía, constitución, inventario, consulta legal, Plan de Lanzamiento, README y 5 planillas, entre ellas 119 celdas de la Planilla Maestra y 25 de las Tarjetas). En `server/main.ts`, los 4 mensajes de las Normas de escritura («las normas de uso de Crecer en Ti»).
+- **No se tocó:** los nombres de archivos y carpetas (`Se_Feliz_*.md`, `… - Sé Feliz.xlsx`, la carpeta de René y el repositorio), para no romper referencias; las menciones históricas de la marca vieja (búsquedas en el INPI y la USPTO); el HISTORIAL; esta bitácora; y el campo `se_feliz_themes` de Pinecone, que es un nombre interno de los datos de la Biblia. Copias previas de las planillas en sus HISTORIAL, «(antes de nombre 11-12)».
+- **René:** commit de `server/main.ts`, `README.md`, `Plan de Lanzamiento MVP — 90 días.md`, `BITACORA.md` y `Camino a la Beta.md`.
+
+## 12/12/2026 — Repositorio y carpeta: `crecer-en-ti-mvp`
+
+- **René** cambió el nombre del repositorio en GitHub (`renecitosgo/se-feliz-nt-mvp` → `renecitosgo/crecer-en-ti-mvp`) y el de la carpeta en su computadora (`C:\Users\virtu\crecer-en-ti-mvp`).
+- GitHub redirige el nombre viejo, pero conviene apuntar el remoto al nuevo: `git remote set-url origin https://github.com/renecitosgo/crecer-en-ti-mvp.git`.
+- Las menciones de `se-feliz-nt-mvp` en las entradas anteriores de esta bitácora quedan como están (son historia).
+- Siguen pendientes, para otro momento: los nombres de los archivos `Se_Feliz_*.md`, `… - Sé Feliz.xlsx` y la carpeta «Sé Feliz - AppCristiana…» dentro de la Carpeta de René.
