@@ -4,3 +4,8 @@ ingestion/data/*.sql
 ingestion/data/*.json
 Carpeta de René/
 *.bak
+
+# Audio y video del avatar (no van a git)
+*.mp3
+*.wav
+*.mp4
