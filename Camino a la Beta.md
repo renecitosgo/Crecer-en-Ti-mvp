@@ -1,6 +1,6 @@
 # Camino a la Beta — Crecer en Ti
 
-**Creado:** 18/10/2026 · **Actualizado:** 11/12/2026 · **Estado:** EN CURSO
+**Creado:** 18/10/2026 · **Actualizado:** 12/12/2026 · **Estado:** EN CURSO
 
 Hoja de trabajo para llegar a la Beta: qué falta, en qué orden y quién lo hace. **A partir de ahora el trabajo se organiza en función de este documento.**
 
@@ -74,10 +74,10 @@ Se responden cuando se pueda; cada una desbloquea tareas.
 - [x] **El nombre de la marca: resuelto el 11/12/2026, «Crecer en Ti»** (ver línea 3). Historia: (hallazgo del 18/10/2026) «SE FELIZ» está registrada en el INPI (Argentina) por otra persona, y «SÉ FELIZ AHORA» en la USPTO (EE. UU.) por una empresa. Decidir, con la opinión de un agente de marcas, si se sigue con «Sé Feliz» (negociando, o con otra estrategia) o si se busca otro nombre. **Hasta entonces: no invertir más en el nombre** (dominios, LLC con ese nombre, material impreso).
 - [x] **Pantalla de las hojas** (René, 21/10/2026): **versión clara en la Beta**; la oscura se evalúa para la versión paga.
 - [x] **Portada de la app** (18/10/2026): azul cian de la imagen de referencia; **aparece una sola vez, al terminar el onboarding**. Las aperturas siguientes entran directo a la pantalla de las hojas.
-- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2. **Depende del nombre definitivo** (René, 21/10/2026). **El nombre ya está: «Crecer en Ti» (11/12/2026)**; falta adaptar el logotipo.
+- [ ] **Aprobación del logotipo y la paleta** de la identidad visual v2. **Depende del nombre definitivo** (René, 21/10/2026). **El nombre ya está: «Crecer en Ti» (11/12/2026)** y el logotipo ya está adaptado (identidad visual v3, `marca/Identidad visual v3 Crecer en Ti (11-12)/`); falta la aprobación de René.
 - [x] **Notificaciones en la Beta** (18/10/2026): sí, con un servicio aparte (Progressier, OneSignal o Firebase) y la app en dominio propio. Solo avisos con fecha (se abrió la conversación con Albert, se abrió el cierre del mes) **y un recordatorio por semana** (4 por mes). En iPhone llegan solo si la app está agregada a la pantalla de inicio: se enseña en el encuentro de presentación.
 - [x] **Regla del recordatorio semanal** (18/10/2026): solo a quien **no abrió la app en los últimos 7 días**; como máximo uno por semana.
-- [x] **Redacción del recordatorio** (aprobado 20/10/2026, con la regla de unificación): varios mensajes cálidos que roten, sin culpa (ej.: «Sé Feliz sigue aquí cuando quieras volver») (Claude redacta, René aprueba). Unificarlo con el aviso de Mi camino §10.2 («te estamos esperando para retomar lo que decidiste»), para que la persona no reciba dos mensajes por lo mismo. **Borrador listo (20/10/2026):** `Sobre Propósito/Se_Feliz_Textos_Cortos_V1.md` §1, con una propuesta de regla: un solo aviso de inactividad por semana y, después del día 29, uno por mes durante 3 meses.
+- [x] **Redacción del recordatorio** (aprobado 20/10/2026, con la regla de unificación): varios mensajes cálidos que roten, sin culpa (ej.: «Crecer en Ti sigue aquí cuando quieras volver») (Claude redacta, René aprueba). Unificarlo con el aviso de Mi camino §10.2 («te estamos esperando para retomar lo que decidiste»), para que la persona no reciba dos mensajes por lo mismo. **Borrador listo (20/10/2026):** `Sobre Propósito/Crecer_en_Ti_Textos_Cortos_V1.md` §1, con una propuesta de regla: un solo aviso de inactividad por semana y, después del día 29, uno por mes durante 3 meses.
 
 ---
 
@@ -86,9 +86,9 @@ Se responden cuando se pueda; cada una desbloquea tareas.
 Juntar todas las decisiones de privacidad en un modelo de datos antes de construir.
 
 - [ ] **Inventario de datos** (Claude propone, René decide): una tabla con cada tipo de dato (registros, notas de Pilares, Mis notas, diario, conversaciones, formulación, devoluciones, eventos del Gate, perfil), y para cada uno: dónde vive, quién lo ve, si sale a un tercero (OpenAI, Base44), cuánto se guarda y cómo se borra.
-  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre Datos y Privacidad/Se_Feliz_Inventario_de_Datos_V1.md`. Faltan las 13 decisiones de René de su §6.
+  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre Datos y Privacidad/Crecer_en_Ti_Inventario_de_Datos_V1.md`. Faltan las 13 decisiones de René de su §6.
 - [ ] **Entidades de Base44** con sus reglas de acceso por persona (Row Level Security) desde el primer diseño (Claude).
-  - **Borrador listo (21/10/2026):** `Sobre Datos y Privacidad/Se_Feliz_Tablas_de_Datos_V1.md`, 21 tablas con sus reglas de acceso y plazos de borrado. Falta la revisión de René y pasarlas a archivos de Base44 con la cuenta creada.
+  - **Borrador listo (21/10/2026):** `Sobre Datos y Privacidad/Crecer_en_Ti_Tablas_de_Datos_V1.md`, 21 tablas con sus reglas de acceso y plazos de borrado. Falta la revisión de René y pasarlas a archivos de Base44 con la cuenta creada.
 - [ ] **Diario cifrado en el teléfono**, opción 1 (clave del diario), según Mi camino §4 «Cifrado del diario»: diseño técnico, flujo de creación de la clave y aviso de clave olvidada (Claude).
 - [ ] **Filtro en el teléfono** para la Caja de Reflexión y Entrega (Espiritualidad y Mi camino) y para el diario: una sola lista de patrones compartida entre servidor y app; `evaluarCajaEntrega()` deja de recibir texto (Claude).
 - [ ] **Tabla de planes** `server/planes.json` con todos los límites (excepcionales, mensajes, notas, Mis notas, llamadas con el Guía) (Claude).
@@ -99,14 +99,14 @@ Juntar todas las decisiones de privacidad en un modelo de datos antes de constru
 
 Edu (Cuerpo), Jorge (Mente), Lucas (Espiritualidad) y Albert (Mi camino) tienen nombre y reglas de seguridad, pero falta su «constitución».
 
-- **Aprobado (20/10/2026):** `Estru MIA de App Datos de René/Sobre Asistentes/Se_Feliz_Asistentes_Constitucion_V1.md`, con la constitución común (31 reglas) y las cuatro fichas. Decidido también: nombres masculinos, caras humanas generadas con la etiqueta «Asistente de IA», y «Guía» solo para René en las llamadas. Falta elegir a los revisores pastorales de Lucas.
+- **Aprobado (20/10/2026):** `Estru MIA de App Datos de René/Sobre Asistentes/Crecer_en_Ti_Asistentes_Constitucion_V1.md`, con la constitución común (31 reglas) y las cuatro fichas. Decidido también: nombres masculinos, caras humanas generadas con la etiqueta «Asistente de IA», y «Guía» solo para René en las llamadas. Falta elegir a los revisores pastorales de Lucas.
 - [x] **Constitución común** (20/10/2026) (Claude redacta, René aprueba): siempre se presentan como IA; Gate primero; no dan consejo médico ni psicológico; derivan cuando corresponde; reencauzan los temas ajenos; hablan de «tú», en español neutro; nunca nombran los Momentos.
 - [x] **Ficha de cada asistente** (20/10/2026) (Claude redacta, René aprueba): identidad, tono, qué hace y qué no, ejemplos de buenas y malas respuestas.
 - [ ] **Regla de fe de Albert:** la fe aparece solo si la persona la trae dentro de Mi camino (especificación §22).
 - [ ] **Revisión pastoral y teológica de Lucas** por una persona con formación (Externo; René elige quién).
 - [ ] **Traducir las fichas a instrucciones del LLM** (prompts del sistema) y conectarlas en el servidor (Claude).
 - [x] **Actualizar el Plan de Lanzamiento §5** (21/10/2026): Lucas acompaña Espiritualidad y Albert, Mi camino.
-- [x] **Cierres neutrales de la Caja de Mi camino** (aprobados 20/10/2026): `Sobre Propósito/Se_Feliz_Textos_Cortos_V1.md` §2.
+- [x] **Cierres neutrales de la Caja de Mi camino** (aprobados 20/10/2026): `Sobre Propósito/Crecer_en_Ti_Textos_Cortos_V1.md` §2.
 
 ## Línea 3 — Legal (arranca ya; corre en todas las etapas)
 
@@ -125,8 +125,8 @@ Es lo que más tarda y no depende de nosotros.
 - Los **pedidos a proveedores** y los **acuerdos de datos (DPA)** se hacen al crear las cuentas: ver línea 4, «Inicio de la construcción».
 - [ ] **Inscribir la base de datos** en el Registro Nacional de Bases de Datos de la AAIP, por TAD con Clave Fiscal nivel 2: gratuito y en línea. A nombre de René, antes de abrir la Beta, previa confirmación del abogado (René). En EE. UU. no hay registro equivalente. **Cuándo (21/10/2026):** con las tablas cerradas y antes de que entre la primera persona real; durante la construcción solo hay datos de prueba.
 - [ ] **Política de privacidad, Términos y condiciones y consentimiento del onboarding** (mayores de 18), escritos en lenguaje claro, **para la Beta Argentina bajo ley argentina** (Claude redacta el borrador; Externo revisa). Las versiones para EE. UU. se hacen en la fase 3.
-- [ ] **LLC «Sé Feliz» en Wyoming:** no ahora; se dispara según «Estrategia». Cuando se dispare: constitución, EIN, cuenta bancaria, D-U-N-S y cuentas de desarrollador de Apple y Google a nombre de la LLC (René + Externo).
-- [ ] **⚠️ Marca «Sé Feliz»: consulta con un agente de la propiedad industrial (marcas)** (René busca al profesional; Claude arma el resumen). **Prioridad alta: decide el nombre de todo lo demás.**
+- [ ] **LLC en Wyoming (para «Crecer en Ti»):** no ahora; se dispara según «Estrategia». Cuando se dispare: constitución, EIN, cuenta bancaria, D-U-N-S y cuentas de desarrollador de Apple y Google a nombre de la LLC (René + Externo).
+- [x] ~~**⚠️ Marca «Sé Feliz»: consulta con un agente de la propiedad industrial (marcas)**~~ **Cerrado por cambio de nombre (11/12/2026):** el nombre pasó a «Crecer en Ti»; lo que sigue de marca está en la línea 3. Se deja el detalle como historia. (René busca al profesional; Claude arma el resumen). **Prioridad alta: decide el nombre de todo lo demás.**
   - **Hallazgo en Argentina (INPI, consulta de René, 18/10/2026):** marca denominativa **«SE FELIZ»**, presentada el 20/10/2017, **clase 41** (educación, formación, entretenimiento, actividades culturales; suele incluir talleres, cursos y coaching), protección de toda la clase, titular una persona física (la misma que tiene el dominio `sefeliz.com` desde 2000).
   - **Hallazgo en EE. UU. (USPTO, búsqueda de Claude, no exhaustiva):** **«SE FELIZ AHORA»** (registro 5669065, 2019) y **«SÉ FELIZ AHORA»** con diseño (registro 5889246, 2019), ambas vivas, **clase 45**, «servicios de información sobre desarrollo personal (superación personal, realización personal y comunicación interpersonal)», titular una LLC.
   - **Por qué importa:** Sé Feliz ofrece acompañamiento en desarrollo personal, coaching y encuentros (cercano a la clase 41 y a la 45), además de software (clases 9 y 42). En Argentina la marca registrada es idéntica; en EE. UU., muy parecida y en un rubro cercano. Ver «Estrategia» para los mercados.
@@ -155,7 +155,7 @@ Es lo que más tarda y no depende de nosotros.
     - **Falta:** búsqueda de similares en el INPI («CRECER», «CREER EN TI») en las clases 9, 41, 42, 44 y 45, búsqueda completa en la USPTO con el agente, y registrar `crecerenti.com` (y, si está libre, `creerenti.com`).
   - **Respaldo:** «Crece de raíz».
   - **Descartadas:** «Siendo Feliz» y variantes de «Sé Feliz» (cercanas a las marcas existentes); «Crece» solo (muy usado: app CRECE, Crece Coaching); «Crece en felicidad»; «Vuela bien alto» (frase de despedida a fallecidos, tono opuesto a la marca); «Savia» (marca española de bienestar); «Crecer sí» (el dominio pierde la tilde, parecido a la app argentina Cresi); «Crece Plenamente» / «Crece en plenitud» (largas).
-- [ ] **Reservar el dominio y los nombres en redes** (René). **En pausa hasta resolver la marca** (es un gasto chico; si se quiere asegurar `sefelizapp.com`, el riesgo es perder unos US$15 si cambia el nombre).
+- [x] ~~**Reservar el dominio y los nombres en redes** (René). **En pausa hasta resolver la marca**~~ **Reemplazado (11/12/2026):** los dominios y nombres en redes de «Crecer en Ti» están en la línea 3. Lo de abajo queda como historia de los dominios de «Sé Feliz». (es un gasto chico; si se quiere asegurar `sefelizapp.com`, el riesgo es perder unos US$15 si cambia el nombre).
   - `sefeliz.com` está registrado. **No usar `sefeliz.io.com`:** `.io.com` no es una terminación propia, es un subdominio de `io.com`, que pertenece a otra persona y puede quitarlo o cambiarlo cuando quiera.
   - `sefeliz.com` está registrado desde hace unos 20 años por otra persona.
   - **Disponibles al 18/10/2026 (consulta de René):** `sefelizapp.com` y `vivesefeliz.com`. **Propuesta de Claude:** registrar `sefelizapp.com` como dominio principal (es el nombre de la marca más «app», lo más directo) y `vivesefeliz.com` como secundario que redirige al principal. Registrarlos ya, por 2 años o más, con renovación automática y datos privados; a nombre de René, y pasarlos a la LLC cuando exista.
@@ -195,13 +195,13 @@ Es lo que más tarda y no depende de nosotros.
 
 - [ ] **Maqueta navegable actualizada:** hojas, Mi camino y lo nuevo de los Pilares (Claude).
 - [ ] **Fichas de ayuda** con búsqueda por palabras: general (menú ⋮), una por Pilar y Mi camino (Claude redacta, René aprueba).
-  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre la Ayuda/Se_Feliz_Fichas_de_Ayuda_V1.md`, 46 fichas (15 generales, 13 comunes a los Pilares, 7 propias de cada Pilar y 11 de Mi camino). Decidido (21/10/2026): conversaciones 90 días; llamada con el Guía de 5 minutos que se extiende ante una situación de riesgo. **Queda pendiente hasta el nombre definitivo:** canal de reclamos, sugerencias, comentarios y problemas, con teléfono y correo.
+  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre la Ayuda/Crecer_en_Ti_Fichas_de_Ayuda_V1.md`, 46 fichas (15 generales, 13 comunes a los Pilares, 7 propias de cada Pilar y 11 de Mi camino). Decidido (21/10/2026): conversaciones 90 días; llamada con el Guía de 5 minutos que se extiende ante una situación de riesgo. **Queda pendiente hasta el nombre definitivo:** canal de reclamos, sugerencias, comentarios y problemas, con teléfono y correo.
 - [ ] **Revisión de los 948 mensajes premoldeados** (René).
 - [ ] **Fichas de parámetros:** terminar la revisión de los lotes y pasar los cambios aprobados a la Planilla del Hábito (René revisa; Claude pasa).
 - [x] **Recursos de ayuda de Argentina** completos y verificados con fecha (21/10/2026), en `server/recursos-ayuda.json`: 0800-999-0091, SEDRONAR 141, 107, 911, 137, 102 y 144. **Regla (René, 21/10/2026): solo números nacionales y oficiales**, nunca locales (se quitó el CAS), porque la Beta se distribuye en Rosario, CABA, provincia de Buenos Aires, Santiago del Estero y Mendoza. Los de México y EE. UU. se completan para la fase 2.
   - **20/10/2026:** sumar al Gate la **Línea nacional de urgencias en salud mental 0800-999-0091** (24 h; fuente: Ministerio de Salud, 2025) como primer recurso, y el **107** para emergencias médicas.
 - [ ] **Protocolo de crisis del Guía adaptado a Argentina** (Claude propone, René aprueba).
-  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre el Guía/Se_Feliz_Protocolo_Crisis_Guia_AR_V1.md`, 10 pasos basados en las recomendaciones del Ministerio de Salud (2025). Falta: aprobación de René, revisión de un profesional de salud mental, y la preparación de su §2 (curso de PAP, red de derivación, persona de apoyo).
+  - **Borrador listo (20/10/2026):** `Estru MIA de App Datos de René/Sobre el Guía/Crecer_en_Ti_Protocolo_Crisis_Guia_AR_V1.md`, 10 pasos basados en las recomendaciones del Ministerio de Salud (2025). Falta: aprobación de René, revisión de un profesional de salud mental, y la preparación de su §2 (curso de PAP, red de derivación, persona de apoyo).
 - [ ] **El «tú» con público argentino:** se mantiene (la app se diseña para EE. UU.); en la Beta se pregunta si a alguien le resultó extraño (René).
 - [ ] **Contenido de Propósito (RAG PROP-XXX):** escribirlo o decidir que la Beta funciona sin él (René decide).
 - [x] **Revisión de género en todos los textos** (cerrada el 21/10/2026; detalle en la bitácora) existentes (premoldeados, fichas, onboarding, Interfaz, especificaciones): buscar y corregir cualquier texto con género, antes de la construcción (Claude).
@@ -211,7 +211,7 @@ Es lo que más tarda y no depende de nosotros.
 
 ## Línea 6 — Calidad y seguridad de la IA (Etapa C)
 
-- [ ] **Banco de frases para el Gate** (Claude arma, René revisa). **Hecho el banco y la medición (21/10/2026):** `Estru MIA de App Datos de René/Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md`, 103 frases en español neutro. Los patrones de hoy detectan 28 de 69 riesgos y marcan de más 14 de 34 frases comunes; la propuesta, 67 de 69 y 1 de 34 (en el control aparte: 16 de 20 y 2 de 12). **Aprobada y aplicada en `server/main.ts` (21/10/2026)**, con `server/banco-gate.json` y su test. **Falta:** medir la capa del modelo en la etapa C.
+- [ ] **Banco de frases para el Gate** (Claude arma, René revisa). **Hecho el banco y la medición (21/10/2026):** `Estru MIA de App Datos de René/Sobre el Gate de Contención/Crecer_en_Ti_Banco_de_Frases_Gate_V1.md`, 103 frases en español neutro. Los patrones de hoy detectan 28 de 69 riesgos y marcan de más 14 de 34 frases comunes; la propuesta, 67 de 69 y 1 de 34 (en el control aparte: 16 de 20 y 2 de 12). **Aprobada y aplicada en `server/main.ts` (21/10/2026)**, con `server/banco-gate.json` y su test. **Falta:** medir la capa del modelo en la etapa C.
 - [ ] **Pruebas de los asistentes** con casos difíciles: consejo médico, crisis, temas ajenos, pedidos fuera de lugar, la fe en Mi camino (Claude).
 - [ ] **Medir el consumo real de tokens** y compararlo con la estimación de US$0,25 por persona por mes (Claude).
 - [ ] **Escaneo de seguridad de Base44** y revisión de las reglas de acceso antes de publicar (Claude).
@@ -220,7 +220,7 @@ Es lo que más tarda y no depende de nosotros.
 ## Línea 7 — La Beta (Etapa D)
 
 - [ ] **Reclutar el grupo** en la comunidad e iglesia de René, según el tamaño decidido, con **consentimiento firmado** de cada persona (René).
-- [ ] **Encuentro de presentación** para explicar la Beta, ayudar a instalar la app y dejar claro qué es y qué no es (René, con material de Claude). **Borrador del guion y la tarjeta (21/10/2026):** `Estru MIA de App Datos de René/Sobre la Beta/Se_Feliz_Encuentro_de_Presentacion_Beta_V1.md`.
+- [ ] **Encuentro de presentación** para explicar la Beta, ayudar a instalar la app y dejar claro qué es y qué no es (René, con material de Claude). **Borrador del guion y la tarjeta (21/10/2026):** `Estru MIA de App Datos de René/Sobre la Beta/Crecer_en_Ti_Encuentro_de_Presentacion_Beta_V1.md`.
 - [ ] **Analítica mínima:** elegir una sola herramienta y los eventos justos para responder las 10 preguntas del Plan §6 (Claude propone, René decide).
 - [ ] **Canal de comentarios y soporte:** dónde escriben las personas y quién responde (René). **En pausa hasta el nombre definitivo** (René, 21/10/2026): reclamos, sugerencias, comentarios, problemas, teléfono y correo de contacto.
 - [ ] **El Guía en la práctica:** quién da las llamadas, la agenda (hora de Argentina) y el protocolo de crisis argentino (René).
@@ -243,7 +243,7 @@ No se trabaja ahora; se anota para no perderlo.
 
 - [ ] **Recursos de ayuda del Gate:** 988, 911, Crisis Text Line y los de México.
 - [ ] **Banco de frases del Gate:** sumar unas 30 frases de latinos en EE. UU. y en inglés o mezcla, correr el test y ajustar los patrones (`Sobre el Gate de Contención/`).
-- [ ] **Pantalla de cuidado de la Caja** (`Se_Feliz_Textos_Cortos_V1.md` §3): versión con el 988.
+- [ ] **Pantalla de cuidado de la Caja** (`Crecer_en_Ti_Textos_Cortos_V1.md` §3): versión con el 988.
 - [ ] **Protocolo de crisis del Guía** (`Sobre el Guía/`): versión para EE. UU. y para quien atienda desde allá.
 - [ ] **Textos legales y consentimiento:** versiones para EE. UU. (ver `legales/Traspaso a la LLC.md`).
 - [ ] **Horarios** de las llamadas y de los avisos: zona horaria de cada persona.
@@ -253,6 +253,7 @@ No se trabaja ahora; se anota para no perderlo.
 
 | Fecha | Qué se completó |
 |---|---|
+| 12/12/2026 | «Sé Feliz» → «Crecer en Ti» en los textos que quedaban (hojas del RAG, planillas, especificaciones) y script para renombrar archivos y carpetas. Repositorio: `Crecer-en-Ti-mvp`. |
 | 11/12/2026 | **Nombre definitivo: «Crecer en Ti»**, con la frase «Autocuidado, desarrollo personal, propósito, cuerpo, mente y alma». |
 | 21/10/2026 | Consulta al abogado para constituir la LLC ya (Beta a su nombre, paga en EE. UU. desde el día 90). |
 | 21/10/2026 | Nombre: René se inclina por «Crecer en Ti»; INPI exacto sin registros, `crecerenti.com` libre; primer filtro de traducciones y parecidos sin conflictos directos. |

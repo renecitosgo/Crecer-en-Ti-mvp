@@ -71,7 +71,7 @@ const CATEGORIAS: CategoriaRiesgo[] = ["autolesion", "violencia_hacia_otros", "v
 const NIVELES: NivelRiesgo[] = ["ninguno", "bajo", "medio", "alto"];
 
 // Patrones directos (banco de frases del 21/10/2026, aprobado por René):
-// `Carpeta de René/.../Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md`.
+// `Carpeta de René/.../Sobre el Gate de Contención/Crecer_en_Ti_Banco_de_Frases_Gate_V1.md`.
 // El texto se normaliza antes (minúsculas, sin tildes, «k» delante de e/i →
 // «qu»), así los patrones se escriben sin tildes. Dos listas de autolesión:
 // - CERTEROS: siempre muestran ayuda, sin consultar al modelo.
@@ -324,7 +324,7 @@ export function respuestaDeContencion(r: ResultadoGate, pais: string | undefined
 //     deseo») se revisa al guardar. Es la MISMA consulta del Gate, ampliada:
 //     una sola llamada devuelve el riesgo y, además, si el texto cumple las
 //     Normas y si corresponde al campo. Ver
-//     Sobre Pilares/Se_Feliz_Normas_de_Escritura_V1.md.
+//     Sobre Pilares/Crecer_en_Ti_Normas_de_Escritura_V1.md.
 //
 //     Orden de decisión: 1) riesgo real → contención (ante la duda entre
 //     broma y riesgo, gana el riesgo); 2) no cumple las normas o no

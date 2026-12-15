@@ -1,5 +1,5 @@
 {
-  "_acerca": "Recursos de ayuda que muestra el Gate de Contención, por país (código ISO de 2 letras, el que eligió la persona al registrarse) y por categoría de riesgo. Es un archivo de DATOS, no de código: se actualiza sin tocar main.ts. En Base44 se convierte en una entidad/tabla que se lee al momento de responder. Cada recurso lleva fuente y fecha de verificación; 'pendiente' = cargado antes del 15/10/2026 y todavía sin re-verificar. Argentina re-verificada completa el 21/10/2026. Regla (René, 21/10/2026): solo números nacionales, nunca locales. Si un país o una categoría no está, se usa 'internacional'.",
+  "_acerca": "Recursos de ayuda que muestra el Gate de Contención, por país (código ISO de 2 letras, el que eligió la persona al registrarse) y por categoría de riesgo. Es un archivo de DATOS, no de código: se actualiza sin tocar main.ts. En Base44 se convierte en una entidad/tabla que se lee al momento de responder. Cada recurso lleva fuente y fecha de verificación; 'pendiente' = cargado antes del 15/10/2026 y todavía sin re-verificar. Argentina re-verificada completa el 21/10/2026. Regla (René, 21/10/2026): solo números nacionales y oficiales, nunca locales (el CAS se quitó el 21/10/2026). Si un país o una categoría no está, se usa 'internacional'.",
   "categorias": ["autolesion", "violencia_hacia_otros", "violencia_sufrida"],
   "paises": {
     "US": {
@@ -21,7 +21,6 @@
     "AR": {
       "autolesion": [
         { "nombre": "Línea Nacional de Orientación y Apoyo en la Urgencia de Salud Mental", "contacto": "0800-999-0091 (confidencial, las 24 horas, los 365 días)", "fuente": "https://www.argentina.gob.ar/dispositivo-0800", "verificado": "2026-10-21" },
-        { "nombre": "Centro de Asistencia al Suicida (CAS)", "contacto": "135 (gratuita) · 0800 345 1435 o (011) 5275-1135 desde todo el país", "fuente": "https://www.asistenciaalsuicida.org.ar", "verificado": "2026-10-21" },
         { "nombre": "SEDRONAR, Línea 141 (consumos problemáticos)", "contacto": "141 (gratuita y anónima, desde todo el país)", "fuente": "https://www.argentina.gob.ar/node/9653", "verificado": "2026-10-21" },
         { "nombre": "Emergencias médicas", "contacto": "107", "fuente": "https://buenosaires.gob.ar/same", "verificado": "2026-10-21" },
         { "nombre": "Emergencias", "contacto": "911", "fuente": "https://buenosaires.gob.ar/gcaba_historico/justiciayseguridad/emergencias/contacto", "verificado": "2026-10-21" }

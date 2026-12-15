@@ -139,7 +139,7 @@ Formato: ✅ ya resuelto y verificado · 🔲 pendiente · ❓ a confirmar con B
 
 ## 5. El componente que falta crear (no es código)
 
-> **Actualización (21/10/2026): resuelto.** El acompañante de Espiritualidad es **Lucas**, asistente de IA. **Albert** acompaña **Mi camino** (Propósito); Edu acompaña Cuerpo y Jorge, Mente. Los cuatro se presentan siempre como IA. La constitución común y las fichas de cada asistente se aprobaron el 20/10/2026: `Carpeta de René/.../Sobre Asistentes/Se_Feliz_Asistentes_Constitucion_V1.md`. Sigue pendiente la revisión pastoral de la ficha de Lucas (René elige quiénes). El texto de abajo queda como registro de cómo se planteó.
+> **Actualización (21/10/2026): resuelto.** El acompañante de Espiritualidad es **Lucas**, asistente de IA. **Albert** acompaña **Mi camino** (Propósito); Edu acompaña Cuerpo y Jorge, Mente. Los cuatro se presentan siempre como IA. La constitución común y las fichas de cada asistente se aprobaron el 20/10/2026: `Carpeta de René/.../Sobre Asistentes/Crecer_en_Ti_Asistentes_Constitucion_V1.md`. Sigue pendiente la revisión pastoral de la ficha de Lucas (René elige quiénes). El texto de abajo queda como registro de cómo se planteó.
 
 El documento original asume que ya existe una "Constitución Pastoral" y un personaje llamado "Pastor Albert". Confirmaste que no existe — el nombre va a cambiar, y la idea es un acompañante espiritual digital que guíe las conversaciones de la dimensión Espiritualidad, no necesariamente representarse como un pastor con nombre propio.
 

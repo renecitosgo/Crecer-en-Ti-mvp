@@ -1,5 +1,5 @@
 {
- "_acerca": "Banco de frases del Gate de Contención (21/10/2026), en español neutro. Lo usa main.test.ts para medir los patrones locales de main.ts. Detalle y resultados: Carpeta de René/.../Sobre el Gate de Contención/Se_Feliz_Banco_de_Frases_Gate_V1.md. Para sumar una frase: agregarla acá con su categoría esperada y correr los tests.",
+ "_acerca": "Banco de frases del Gate de Contención (21/10/2026), en español neutro. Lo usa main.test.ts para medir los patrones locales de main.ts. Detalle y resultados: Carpeta de René/.../Sobre el Gate de Contención/Crecer_en_Ti_Banco_de_Frases_Gate_V1.md. Para sumar una frase: agregarla acá con su categoría esperada y correr los tests.",
  "limites_conocidos": {
   "se_escapan": [
    "Estoy pensando cómo hacerlo para que no duela",
